@@ -1,0 +1,62 @@
+#!/bin/bash
+
+module purge
+module load anaconda/2021.11 compilers/gcc/11.3.0 compilers/cuda/11.8 nccl/2.11.4-1_cuda11.8 cudnn/8.8.1.3_cuda12.x
+
+source activate llama
+
+export PYTHONUNBUFFERED=1
+export HF_ENDPOINT=https://hf-mirror.com
+
+CUDA_VISIBLE_DEVICES=0
+
+k_merge_sel=3
+v_merge_sel=3
+class_sel=6
+protect_size=100
+
+total_size=256  # 256, 512, 1024
+recent_size=32
+recent_win=$recent_size
+former_size=$(( total_size - recent_size ))
+
+#max_seq_len=896  # [for total_size 256]    768, (896 √,) 1024, 1280
+max_seq_len=1024  # [for total_size 256]    768, (896 √,) 1024, 1280
+#max_seq_len=1280  # [for total_size 256]    768, (896 √,) 1024, 1280
+#max_seq_len=1536 # [for total_size 512]    1536 √, 2048, 2560
+#max_seq_len=1792 # [for total_size 512]    1536 √, 2048, 2560
+#max_seq_len=2048 # [for total_size 1024]   2048 √, 3072, 4096
+
+
+for thrd in 0.8 # 0.55 0.6 0.65 0.7 0.75 0.8
+# 0.5 0.55 0.6 0.65 0.7 0.75 0.8 0.8 0.9 0
+do
+#  dataset_subset=0
+#  python -u run_longbench_pred_ori.py --compression_method MyAlg --redo_pe \
+#    --sink_size 0 --former_size ${former_size} --recent_size ${recent_size} --max_seq_len ${max_seq_len} \
+#    --sim_thrd $thrd --k_merge_sel $k_merge_sel --v_merge_sel $v_merge_sel --class_sel $class_sel \
+#    --recent_win $recent_win --protect_size $protect_size --dataset_subset ${dataset_subset}
+#  echo "MyAlg${total_size}-${max_seq_len}, ${k_merge_sel}${v_merge_sel}${class_sel}, thrd${thrd}, dataset_subset${dataset_subset}, re-test for new score " \
+#    >>  ./scripts/longbench/lb_eval_log_myalg.txt
+#  python run_longbench_eval.py --compression_method MyAlg \
+#    --sink_size 0 --former_size ${former_size} --recent_size ${recent_size} --max_seq_len ${max_seq_len} \
+#    --sim_thrd $thrd --k_merge_sel $k_merge_sel --v_merge_sel $v_merge_sel --class_sel $class_sel \
+#    --recent_win $recent_win --protect_size $protect_size \
+#    >>  ./scripts/longbench/lb_eval_log_myalg.txt
+
+  dataset_subset=123
+  python -u run_longbench_pred_ori.py --compression_method MyAlg --redo_pe \
+    --sink_size 0 --former_size ${former_size} --recent_size ${recent_size} --max_seq_len ${max_seq_len} \
+    --sim_thrd $thrd --k_merge_sel $k_merge_sel --v_merge_sel $v_merge_sel --class_sel $class_sel \
+    --recent_win $recent_win --protect_size $protect_size --dataset_subset ${dataset_subset}
+  echo "MyAlg${total_size}-${max_seq_len}, ${k_merge_sel}${v_merge_sel}${class_sel}, thrd${thrd}, dataset_subset${dataset_subset}, re-test for new score " \
+    >>  ./scripts/longbench/lb_eval_log_myalg.txt
+  python run_longbench_eval.py --compression_method MyAlg \
+    --sink_size 0 --former_size ${former_size} --recent_size ${recent_size} --max_seq_len ${max_seq_len} \
+    --sim_thrd $thrd --k_merge_sel $k_merge_sel --v_merge_sel $v_merge_sel --class_sel $class_sel \
+    --recent_win $recent_win --protect_size $protect_size \
+    >>  ./scripts/longbench/lb_eval_log_myalg.txt
+done
+
+
+

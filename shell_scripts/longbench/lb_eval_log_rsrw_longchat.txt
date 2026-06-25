@@ -1,0 +1,4 @@
+FULL - 
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_FULL/hotpotqa.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_FULL/triviaqa.jsonl']
+predicted dataset hotpotqa is not enough
+predicted length: 0, total length: 200

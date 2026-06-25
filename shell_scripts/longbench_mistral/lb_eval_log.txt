@@ -1,0 +1,206 @@
+FULL, +, dataset_subset 0
+Evaluating on: ['outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/2wikimqa.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/hotpotqa.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/multifieldqa_en.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/musique.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/narrativeqa.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/qasper.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/qmsum.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/samsum.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/trec.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/triviaqa.jsonl']
+[2024-09-08 14:01:32] (num: 10, avg: 39.932)
+{'hotpotqa': 36.42, '2wikimqa': 21.77, 'musique': 19.13, 'multifieldqa_en': 47.12, 'narrativeqa': 21.02, 'qasper': 29.62, 'qmsum': 24.02, 'triviaqa': 86.23, 'samsum': 42.99, 'trec': 71.0}
+
+FULL, +, dataset_subset 123
+Evaluating on: ['outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/2wikimqa.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/gov_report.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/hotpotqa.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/lcc.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/multi_news.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/multifieldqa_en.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/musique.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/narrativeqa.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/passage_count.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/passage_retrieval_en.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/qasper.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/qmsum.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/repobench-p.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/samsum.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/trec.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_FULL/triviaqa.jsonl']
+[2024-09-08 18:03:34] (num: 16, avg: 41.07812500000001)
+{'hotpotqa': 36.42, '2wikimqa': 21.77, 'musique': 19.13, 'multifieldqa_en': 47.12, 'narrativeqa': 21.02, 'qasper': 29.62, 'gov_report': 32.57, 'qmsum': 24.02, 'multi_news': 27.09, 'triviaqa': 86.23, 'samsum': 42.99, 'trec': 71.0, 'passage_retrieval_en': 89.33, 'passage_count': 3.07, 'lcc': 54.0, 'repobench-p': 51.87}
+
+H2O, 128+128, dataset_subset 0
+Evaluating on: ['outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/2wikimqa_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/hotpotqa_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/multifieldqa_en_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/musique_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/narrativeqa_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/qasper_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/qmsum_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/samsum_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/trec_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/triviaqa_0_128_128.jsonl']
+[2024-09-08 22:15:04] (num: 10, avg: 31.821000000000005)
+{'hotpotqa': 23.31, '2wikimqa': 14.07, 'musique': 10.32, 'multifieldqa_en': 33.42, 'narrativeqa': 14.29, 'qasper': 16.75, 'qmsum': 21.09, 'triviaqa': 83.22, 'samsum': 38.74, 'trec': 63.0}
+
+H2O, 128+128, dataset_subset 1230
+Evaluating on: ['outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/2wikimqa_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/gov_report_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/hotpotqa_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/lcc_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/multi_news_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/multifieldqa_en_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/musique_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/narrativeqa_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/passage_count_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/passage_retrieval_en_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/qasper_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/qmsum_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/repobench-p_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/samsum_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/trec_0_128_128.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/triviaqa_0_128_128.jsonl']
+[2024-09-09 07:53:30] (num: 16, avg: 30.864375000000003)
+{'hotpotqa': 23.31, '2wikimqa': 14.07, 'musique': 10.32, 'multifieldqa_en': 33.42, 'narrativeqa': 14.29, 'qasper': 16.75, 'gov_report': 23.12, 'qmsum': 21.09, 'multi_news': 23.73, 'triviaqa': 83.22, 'samsum': 38.74, 'trec': 63.0, 'passage_retrieval_en': 31.5, 'passage_count': 3.44, 'lcc': 49.17, 'repobench-p': 44.66}
+
+H2O, 256+256, dataset_subset 0
+Evaluating on: ['outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/2wikimqa_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/hotpotqa_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/multifieldqa_en_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/musique_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/narrativeqa_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/qasper_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/qmsum_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/samsum_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/trec_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/triviaqa_0_256_256.jsonl']
+[2024-09-09 11:18:56] (num: 10, avg: 33.216)
+{'hotpotqa': 26.59, '2wikimqa': 14.33, 'musique': 11.43, 'multifieldqa_en': 35.38, 'narrativeqa': 15.68, 'qasper': 18.64, 'qmsum': 21.66, 'triviaqa': 82.18, 'samsum': 41.77, 'trec': 64.5}
+
+
+
+H2O, 256+256, dataset_subset 1230
+Evaluating on: ['outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/2wikimqa_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/gov_report_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/hotpotqa_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/lcc_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/multi_news_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/multifieldqa_en_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/musique_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/narrativeqa_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/passage_count_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/passage_retrieval_en_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/qasper_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/qmsum_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/repobench-p_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/samsum_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/trec_0_256_256.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/triviaqa_0_256_256.jsonl']
+[2024-09-09 20:44:32] (num: 16, avg: 32.021249999999995)
+{'hotpotqa': 26.59, '2wikimqa': 14.33, 'musique': 11.43, 'multifieldqa_en': 35.38, 'narrativeqa': 15.68, 'qasper': 18.64, 'gov_report': 24.18, 'qmsum': 21.66, 'multi_news': 25.1, 'triviaqa': 82.18, 'samsum': 41.77, 'trec': 64.5, 'passage_retrieval_en': 29.72, 'passage_count': 2.59, 'lcc': 50.89, 'repobench-p': 47.7}
+
+H2O, 512+512, dataset_subset 0
+Evaluating on: ['outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/2wikimqa_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/hotpotqa_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/multifieldqa_en_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/musique_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/narrativeqa_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/qasper_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/qmsum_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/samsum_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/trec_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/triviaqa_0_512_512.jsonl']
+[2024-09-10 00:05:49] (num: 10, avg: 35.13)
+{'hotpotqa': 28.75, '2wikimqa': 14.89, 'musique': 11.56, 'multifieldqa_en': 39.75, 'narrativeqa': 17.68, 'qasper': 21.11, 'qmsum': 21.88, 'triviaqa': 84.74, 'samsum': 42.94, 'trec': 68.0}
+
+H2O, 512+512, dataset_subset 1230
+Evaluating on: ['outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/2wikimqa_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/gov_report_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/hotpotqa_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/lcc_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/multi_news_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/multifieldqa_en_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/musique_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/narrativeqa_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/passage_count_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/passage_retrieval_en_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/qasper_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/qmsum_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/repobench-p_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/samsum_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/trec_0_512_512.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/triviaqa_0_512_512.jsonl']
+[2024-09-10 09:33:33] (num: 16, avg: 34.238125)
+{'hotpotqa': 28.75, '2wikimqa': 14.89, 'musique': 11.56, 'multifieldqa_en': 39.75, 'narrativeqa': 17.68, 'qasper': 21.11, 'gov_report': 26.0, 'qmsum': 21.88, 'multi_news': 26.15, 'triviaqa': 84.74, 'samsum': 42.94, 'trec': 68.0, 'passage_retrieval_en': 40.33, 'passage_count': 2.09, 'lcc': 53.19, 'repobench-p': 48.75}
+
+H2O, 1024+1024, dataset_subset 0
+Evaluating on: ['outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/2wikimqa_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/hotpotqa_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/multifieldqa_en_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/musique_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/narrativeqa_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/qasper_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/qmsum_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/samsum_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/trec_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/triviaqa_0_1024_1024.jsonl']
+[2024-09-10 12:56:28] (num: 10, avg: 37.129000000000005)
+{'hotpotqa': 32.15, '2wikimqa': 17.18, 'musique': 13.15, 'multifieldqa_en': 42.2, 'narrativeqa': 20.0, 'qasper': 25.39, 'qmsum': 21.96, 'triviaqa': 86.39, 'samsum': 42.37, 'trec': 70.5}
+
+CAM, 256
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/2wikimqa_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/gov_report_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/hotpotqa_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/lcc_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/multi_news_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/multifieldqa_en_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/musique_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/narrativeqa_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/passage_count_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/passage_retrieval_en_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/qasper_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/qmsum_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/repobench-p_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/samsum_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/trec_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/triviaqa_4_252.jsonl']
+predicted dataset hotpotqa is not enough
+predicted length: 399, total length: 200
+predicted dataset 2wikimqa is not enough
+predicted length: 385, total length: 200
+predicted dataset musique is not enough
+predicted length: 369, total length: 200
+predicted dataset multifieldqa_en is not enough
+predicted length: 251, total length: 150
+predicted dataset narrativeqa is not enough
+predicted length: 347, total length: 200
+predicted dataset qasper is not enough
+predicted length: 320, total length: 200
+CAM, 256
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/2wikimqa_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/gov_report_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/hotpotqa_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/lcc_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/multi_news_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/multifieldqa_en_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/musique_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/narrativeqa_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/passage_count_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/passage_retrieval_en_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/qasper_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/qmsum_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/repobench-p_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/samsum_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/trec_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/triviaqa_4_252.jsonl']
+predicted dataset hotpotqa is not enough
+predicted length: 399, total length: 200
+predicted dataset 2wikimqa is not enough
+predicted length: 385, total length: 200
+predicted dataset qmsum is not enough
+predicted length: 335, total length: 200
+predicted dataset musique is not enough
+predicted length: 369, total length: 200
+predicted dataset multifieldqa_en is not enough
+predicted length: 251, total length: 150
+predicted dataset narrativeqa is not enough
+predicted length: 347, total length: 200
+predicted dataset qasper is not enough
+predicted length: 320, total length: 200
+predicted dataset triviaqa is not enough
+predicted length: 123, total length: 200
+[2024-09-10 21:31:50] (num: 16, avg: 18.09125)
+{'hotpotqa': 7.95, '2wikimqa': 8.7, 'musique': 3.9, 'multifieldqa_en': 8.44, 'narrativeqa': 0.79, 'qasper': 3.62, 'gov_report': 16.57, 'qmsum': 10.91, 'multi_news': 18.35, 'triviaqa': 24.08, 'samsum': 35.17, 'trec': 39.5, 'passage_retrieval_en': 5.5, 'passage_count': 4.0, 'lcc': 53.25, 'repobench-p': 48.73}
+
+predicted dataset qmsum is not enough
+predicted length: 335, total length: 200
+predicted dataset triviaqa is not enough
+predicted length: 123, total length: 200
+[2024-09-10 21:32:15] (num: 16, avg: 18.09125)
+{'hotpotqa': 7.95, '2wikimqa': 8.7, 'musique': 3.9, 'multifieldqa_en': 8.44, 'narrativeqa': 0.79, 'qasper': 3.62, 'gov_report': 16.57, 'qmsum': 10.91, 'multi_news': 18.35, 'triviaqa': 24.08, 'samsum': 35.17, 'trec': 39.5, 'passage_retrieval_en': 5.5, 'passage_count': 4.0, 'lcc': 53.25, 'repobench-p': 48.73}
+
+CAM, 256
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/2wikimqa_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/gov_report_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/hotpotqa_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/lcc_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/multi_news_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/multifieldqa_en_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/musique_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/narrativeqa_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/passage_count_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/passage_retrieval_en_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/qasper_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/qmsum_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/repobench-p_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/samsum_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/trec_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/triviaqa_4_252.jsonl']
+predicted dataset hotpotqa is not enough
+predicted length: 399, total length: 200
+predicted dataset 2wikimqa is not enough
+predicted length: 385, total length: 200
+predicted dataset musique is not enough
+predicted length: 369, total length: 200
+predicted dataset multifieldqa_en is not enough
+predicted length: 251, total length: 150
+predicted dataset narrativeqa is not enough
+predicted length: 347, total length: 200
+predicted dataset qasper is not enough
+predicted length: 320, total length: 200
+predicted dataset qmsum is not enough
+predicted length: 335, total length: 200
+predicted dataset triviaqa is not enough
+predicted length: 123, total length: 200
+[2024-09-10 21:35:52] (num: 16, avg: 18.09125)
+{'hotpotqa': 7.95, '2wikimqa': 8.7, 'musique': 3.9, 'multifieldqa_en': 8.44, 'narrativeqa': 0.79, 'qasper': 3.62, 'gov_report': 16.57, 'qmsum': 10.91, 'multi_news': 18.35, 'triviaqa': 24.08, 'samsum': 35.17, 'trec': 39.5, 'passage_retrieval_en': 5.5, 'passage_count': 4.0, 'lcc': 53.25, 'repobench-p': 48.73}
+
+CAM, 256
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/2wikimqa_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/gov_report_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/hotpotqa_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/lcc_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/multi_news_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/multifieldqa_en_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/musique_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/narrativeqa_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/passage_count_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/passage_retrieval_en_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/qasper_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/qmsum_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/repobench-p_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/samsum_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/trec_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/triviaqa_4_252.jsonl']
+predicted dataset hotpotqa is not enough
+predicted length: 399, total length: 200
+predicted dataset 2wikimqa is not enough
+predicted length: 385, total length: 200
+predicted dataset musique is not enough
+predicted length: 369, total length: 200
+predicted dataset multifieldqa_en is not enough
+predicted length: 251, total length: 150
+predicted dataset narrativeqa is not enough
+predicted length: 347, total length: 200
+predicted dataset qasper is not enough
+predicted length: 320, total length: 200
+predicted dataset qmsum is not enough
+predicted length: 335, total length: 200
+predicted dataset triviaqa is not enough
+predicted length: 123, total length: 200
+[2024-09-10 22:02:07] (num: 16, avg: 18.09125)
+{'hotpotqa': 7.95, '2wikimqa': 8.7, 'musique': 3.9, 'multifieldqa_en': 8.44, 'narrativeqa': 0.79, 'qasper': 3.62, 'gov_report': 16.57, 'qmsum': 10.91, 'multi_news': 18.35, 'triviaqa': 24.08, 'samsum': 35.17, 'trec': 39.5, 'passage_retrieval_en': 5.5, 'passage_count': 4.0, 'lcc': 53.25, 'repobench-p': 48.73}
+
+H2O, 1024+1024, dataset_subset 1230
+Evaluating on: ['outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/2wikimqa_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/gov_report_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/hotpotqa_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/lcc_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/multi_news_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/multifieldqa_en_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/musique_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/narrativeqa_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/passage_count_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/passage_retrieval_en_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/qasper_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/qmsum_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/repobench-p_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/samsum_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/trec_0_1024_1024.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_H2O/triviaqa_0_1024_1024.jsonl']
+[2024-09-10 22:21:24] (num: 16, avg: 36.413125)
+{'hotpotqa': 32.15, '2wikimqa': 17.18, 'musique': 13.15, 'multifieldqa_en': 42.2, 'narrativeqa': 20.0, 'qasper': 25.39, 'gov_report': 28.09, 'qmsum': 21.96, 'multi_news': 26.8, 'triviaqa': 86.39, 'samsum': 42.37, 'trec': 70.5, 'passage_retrieval_en': 50.55, 'passage_count': 2.01, 'lcc': 53.26, 'repobench-p': 50.61}
+
+CAM, 256
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/2wikimqa_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/gov_report_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/hotpotqa_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/lcc_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/multi_news_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/multifieldqa_en_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/musique_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/narrativeqa_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/passage_count_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/passage_retrieval_en_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/qasper_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/qmsum_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/repobench-p_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/samsum_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/trec_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/triviaqa_4_252.jsonl']
+predicted dataset hotpotqa is not enough
+predicted length: 399, total length: 200
+predicted dataset 2wikimqa is not enough
+predicted length: 385, total length: 200
+predicted dataset musique is not enough
+predicted length: 369, total length: 200
+predicted dataset multifieldqa_en is not enough
+predicted length: 251, total length: 150
+predicted dataset narrativeqa is not enough
+predicted length: 347, total length: 200
+predicted dataset qasper is not enough
+predicted length: 320, total length: 200
+predicted dataset qmsum is not enough
+predicted length: 335, total length: 200
+predicted dataset triviaqa is not enough
+predicted length: 123, total length: 200
+[2024-09-15 18:32:01] (num: 16, avg: 18.09125)
+{'hotpotqa': 7.95, '2wikimqa': 8.7, 'musique': 3.9, 'multifieldqa_en': 8.44, 'narrativeqa': 0.79, 'qasper': 3.62, 'gov_report': 16.57, 'qmsum': 10.91, 'multi_news': 18.35, 'triviaqa': 24.08, 'samsum': 35.17, 'trec': 39.5, 'passage_retrieval_en': 5.5, 'passage_count': 4.0, 'lcc': 53.25, 'repobench-p': 48.73}
+
+CAM, 256
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/2wikimqa_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/gov_report_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/hotpotqa_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/lcc_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/multi_news_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/multifieldqa_en_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/musique_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/narrativeqa_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/passage_count_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/passage_retrieval_en_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/qasper_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/qmsum_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/repobench-p_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/samsum_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/trec_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/triviaqa_4_252.jsonl']
+predicted dataset hotpotqa is not enough
+predicted length: 399, total length: 200
+predicted dataset 2wikimqa is not enough
+predicted length: 385, total length: 200
+predicted dataset musique is not enough
+predicted length: 369, total length: 200
+predicted dataset multifieldqa_en is not enough
+predicted length: 251, total length: 150
+predicted dataset narrativeqa is not enough
+predicted length: 347, total length: 200
+predicted dataset qasper is not enough
+predicted length: 320, total length: 200
+predicted dataset qmsum is not enough
+predicted length: 335, total length: 200
+predicted dataset triviaqa is not enough
+predicted length: 123, total length: 200
+[2024-09-16 11:01:01] (num: 16, avg: 18.09125)
+{'hotpotqa': 7.95, '2wikimqa': 8.7, 'musique': 3.9, 'multifieldqa_en': 8.44, 'narrativeqa': 0.79, 'qasper': 3.62, 'gov_report': 16.57, 'qmsum': 10.91, 'multi_news': 18.35, 'triviaqa': 24.08, 'samsum': 35.17, 'trec': 39.5, 'passage_retrieval_en': 5.5, 'passage_count': 4.0, 'lcc': 53.25, 'repobench-p': 48.73}
+
+CAM, 256
+Evaluating on: ['outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_CAM/2wikimqa_4_252.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_CAM/gov_report_4_252.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_CAM/hotpotqa_4_252.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_CAM/lcc_4_252.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_CAM/multi_news_4_252.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_CAM/multifieldqa_en_4_252.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_CAM/musique_4_252.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_CAM/narrativeqa_4_252.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_CAM/passage_count_4_252.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_CAM/passage_retrieval_en_4_252.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_CAM/qasper_4_252.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_CAM/qmsum_4_252.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_CAM/repobench-p_4_252.jsonl', 'outputs/eval_longbench/pred/Mistral-7B-Instruct-v0.2_CAM/triviaqa_4_252.jsonl']
+predicted dataset triviaqa is not enough
+predicted length: 137, total length: 200
+[2024-09-16 11:01:39] (num: 14, avg: 25.475)
+{'hotpotqa': 21.19, '2wikimqa': 13.24, 'musique': 10.25, 'multifieldqa_en': 26.32, 'narrativeqa': 13.72, 'qasper': 11.61, 'gov_report': 17.85, 'qmsum': 19.75, 'multi_news': 18.9, 'triviaqa': 80.56, 'passage_retrieval_en': 24.85, 'passage_count': 3.82, 'lcc': 50.53, 'repobench-p': 44.06}
+
+CAM, 256
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/2wikimqa_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/gov_report_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/hotpotqa_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/lcc_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/multi_news_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/multifieldqa_en_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/musique_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/narrativeqa_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/passage_count_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/passage_retrieval_en_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/qasper_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/qmsum_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/repobench-p_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/samsum_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/trec_4_252.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_CAM/triviaqa_4_252.jsonl']
+predicted dataset hotpotqa is not enough
+predicted length: 399, total length: 200
+predicted dataset 2wikimqa is not enough
+predicted length: 385, total length: 200
+predicted dataset musique is not enough
+predicted length: 369, total length: 200
+predicted dataset multifieldqa_en is not enough
+predicted length: 251, total length: 150
+predicted dataset narrativeqa is not enough
+predicted length: 347, total length: 200
+predicted dataset qasper is not enough
+predicted length: 320, total length: 200
+predicted dataset qmsum is not enough
+predicted length: 335, total length: 200
+predicted dataset triviaqa is not enough
+predicted length: 123, total length: 200
+[2024-09-16 16:56:45] (num: 16, avg: 18.09125)
+{'hotpotqa': 7.95, '2wikimqa': 8.7, 'musique': 3.9, 'multifieldqa_en': 8.44, 'narrativeqa': 0.79, 'qasper': 3.62, 'gov_report': 16.57, 'qmsum': 10.91, 'multi_news': 18.35, 'triviaqa': 24.08, 'samsum': 35.17, 'trec': 39.5, 'passage_retrieval_en': 5.5, 'passage_count': 4.0, 'lcc': 53.25, 'repobench-p': 48.73}
+

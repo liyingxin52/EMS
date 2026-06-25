@@ -1,0 +1,1150 @@
+MyAlg512-2048, 336, thrd0.6
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/2wikimqa_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/gov_report_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/hotpotqa_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/lcc_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/multi_news_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/multifieldqa_en_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/musique_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/narrativeqa_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_count_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qasper_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qmsum_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/repobench-p_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/samsum_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/trec_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/triviaqa_0_480_32_2048_0.6_336_rw32_p100.jsonl']
+[2024-09-07 21:57:03] (num: 16, avg: 40.37375)
+{'hotpotqa': 44.81, '2wikimqa': 36.04, 'musique': 21.93, 'multifieldqa_en': 37.64, 'narrativeqa': 23.76, 'qasper': 31.42, 'gov_report': 23.79, 'qmsum': 22.21, 'multi_news': 24.97, 'triviaqa': 90.27, 'samsum': 40.2, 'trec': 69.0, 'passage_retrieval_en': 66.6, 'passage_count': 6.54, 'lcc': 57.11, 'repobench-p': 49.69}
+
+MyAlg512-2048, 336, thrd0.65
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/2wikimqa_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/gov_report_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/hotpotqa_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/lcc_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/multi_news_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/multifieldqa_en_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/musique_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/narrativeqa_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_count_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qasper_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qmsum_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/repobench-p_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/samsum_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/trec_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/triviaqa_0_480_32_2048_0.65_336_rw32_p100.jsonl']
+[2024-09-07 21:51:15] (num: 16, avg: 40.38625)
+{'hotpotqa': 45.31, '2wikimqa': 35.72, 'musique': 22.17, 'multifieldqa_en': 36.59, 'narrativeqa': 23.92, 'qasper': 30.98, 'gov_report': 23.43, 'qmsum': 22.42, 'multi_news': 24.99, 'triviaqa': 90.27, 'samsum': 40.47, 'trec': 69.0, 'passage_retrieval_en': 66.6, 'passage_count': 6.66, 'lcc': 57.05, 'repobench-p': 50.6}
+
+MyAlg512-2048, 336, thrd0.75
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/2wikimqa_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/gov_report_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/hotpotqa_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/lcc_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/multi_news_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/multifieldqa_en_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/musique_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/narrativeqa_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_count_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qasper_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qmsum_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/repobench-p_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/samsum_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/trec_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/triviaqa_0_480_32_2048_0.75_336_rw32_p100.jsonl']
+[2024-09-07 21:27:09] (num: 16, avg: 40.376250000000006)
+{'hotpotqa': 46.12, '2wikimqa': 35.67, 'musique': 21.81, 'multifieldqa_en': 36.54, 'narrativeqa': 24.11, 'qasper': 30.93, 'gov_report': 23.41, 'qmsum': 22.55, 'multi_news': 24.99, 'triviaqa': 90.02, 'samsum': 39.59, 'trec': 68.5, 'passage_retrieval_en': 66.6, 'passage_count': 6.5, 'lcc': 57.57, 'repobench-p': 51.11}
+
+MyAlg512-2048, 336, thrd0.8
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/2wikimqa_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/gov_report_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/hotpotqa_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/lcc_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/multi_news_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/multifieldqa_en_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/musique_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/narrativeqa_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_count_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qasper_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qmsum_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/repobench-p_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/samsum_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/trec_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/triviaqa_0_480_32_2048_0.8_336_rw32_p100.jsonl']
+[2024-09-07 20:13:09] (num: 16, avg: 40.405625)
+{'hotpotqa': 45.6, '2wikimqa': 35.56, 'musique': 21.83, 'multifieldqa_en': 37.01, 'narrativeqa': 24.14, 'qasper': 30.93, 'gov_report': 23.42, 'qmsum': 22.47, 'multi_news': 25.33, 'triviaqa': 90.02, 'samsum': 39.69, 'trec': 68.0, 'passage_retrieval_en': 66.6, 'passage_count': 6.75, 'lcc': 57.63, 'repobench-p': 51.51}
+MyAlg512-1024, 336, thrd0.5, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1024_0.5_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:10:24] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-1024, 336, thrd0.5, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1024_0.5_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:10:25] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2048, 336, thrd0.5, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2048_0.5_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:10:47] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2560, 336, thrd0.5, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2560_0.5_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:10:57] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2560, 336, thrd0.5, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2560_0.5_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:11:07] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2048, 336, thrd0.5, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2048_0.5_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:11:18] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-1024, 336, thrd0.55, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1024_0.55_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:11:36] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-1024, 336, thrd0.55, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1024_0.55_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:11:45] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2048, 336, thrd0.55, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2048_0.55_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:11:52] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2560, 336, thrd0.55, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2560_0.55_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:12:01] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2048, 336, thrd0.55, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2048_0.55_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:12:25] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-1024, 336, thrd0.6, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1024_0.6_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:12:46] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2048, 336, thrd0.6, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2048_0.6_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:12:59] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2560, 336, thrd0.6, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2560_0.6_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:13:09] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-1024, 336, thrd0.6, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1024_0.6_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:13:11] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2560, 336, thrd0.55, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2560_0.55_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:13:33] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2048, 336, thrd0.6, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/2wikimqa_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/gov_report_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/hotpotqa_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/lcc_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/multi_news_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/multifieldqa_en_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/musique_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/narrativeqa_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_count_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qasper_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qmsum_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/repobench-p_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/samsum_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/trec_0_480_32_2048_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/triviaqa_0_480_32_2048_0.6_336_rw32_p100.jsonl']
+MyAlg512-1024, 336, thrd0.65, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1024_0.65_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:13:57] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:14:28] (num: 16, avg: 31.745)
+{'hotpotqa': 32.07, '2wikimqa': 22.53, 'musique': 10.33, 'multifieldqa_en': 38.65, 'narrativeqa': 16.11, 'qasper': 25.21, 'gov_report': 26.09, 'qmsum': 21.76, 'multi_news': 24.62, 'triviaqa': 80.93, 'samsum': 37.51, 'trec': 63.5, 'passage_retrieval_en': 0.0, 'passage_count': 0.0, 'lcc': 56.74, 'repobench-p': 51.87}
+
+MyAlg512-2048, 336, thrd0.65, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2048_0.65_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:14:37] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2560, 336, thrd0.6, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2560_0.6_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:14:47] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-1024, 336, thrd0.65, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1024_0.65_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:14:56] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2560, 336, thrd0.65, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2560_0.65_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:14:59] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-1024, 336, thrd0.75, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1024_0.75_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:15:37] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2048, 336, thrd0.65, protect_size100, dataset_subset111
+MyAlg512-2048, 336, thrd0.75, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/2wikimqa_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/gov_report_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/hotpotqa_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/lcc_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/multi_news_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/multifieldqa_en_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/musique_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/narrativeqa_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_count_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qasper_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qmsum_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/repobench-p_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/samsum_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/trec_0_480_32_2048_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/triviaqa_0_480_32_2048_0.65_336_rw32_p100.jsonl']
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2048_0.75_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:15:49] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-1024, 336, thrd0.75, protect_size100, dataset_subset111
+MyAlg512-2560, 336, thrd0.65, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1024_0.75_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:15:54] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2560_0.65_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:15:55] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:16:30] (num: 16, avg: 31.8575)
+{'hotpotqa': 31.79, '2wikimqa': 22.77, 'musique': 10.74, 'multifieldqa_en': 37.59, 'narrativeqa': 15.91, 'qasper': 25.53, 'gov_report': 26.37, 'qmsum': 21.71, 'multi_news': 24.94, 'triviaqa': 82.13, 'samsum': 37.88, 'trec': 64.0, 'passage_retrieval_en': 0.0, 'passage_count': 0.0, 'lcc': 56.83, 'repobench-p': 51.53}
+
+MyAlg512-1024, 336, thrd0.8, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1024_0.8_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:16:38] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2048, 336, thrd0.8, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2048_0.8_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:17:19] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-1024, 336, thrd0.8, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1024_0.8_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:17:27] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2560, 336, thrd0.75, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2560_0.75_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:17:30] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2560, 336, thrd0.75, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2560_0.75_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:17:32] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2048, 336, thrd0.75, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/2wikimqa_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/gov_report_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/hotpotqa_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/lcc_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/multi_news_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/multifieldqa_en_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/musique_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/narrativeqa_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_count_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qasper_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qmsum_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/repobench-p_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/samsum_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/trec_0_480_32_2048_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/triviaqa_0_480_32_2048_0.75_336_rw32_p100.jsonl']
+MyAlg512-1024, 336, thrd0.85, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1024_0.85_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:17:37] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:18:13] (num: 16, avg: 31.971874999999997)
+{'hotpotqa': 32.1, '2wikimqa': 22.9, 'musique': 10.78, 'multifieldqa_en': 38.8, 'narrativeqa': 16.41, 'qasper': 24.85, 'gov_report': 26.11, 'qmsum': 21.84, 'multi_news': 24.68, 'triviaqa': 82.45, 'samsum': 37.51, 'trec': 64.0, 'passage_retrieval_en': 0.0, 'passage_count': 0.5, 'lcc': 56.09, 'repobench-p': 52.53}
+
+MyAlg512-1024, 336, thrd0.85, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1024_0.85_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:18:17] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2560, 336, thrd0.8, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2560_0.8_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:18:46] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2560, 336, thrd0.8, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2560_0.8_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:18:48] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-1024, 336, thrd0.9, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1024_0.9_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:18:51] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2048, 336, thrd0.85, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2048_0.85_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:19:08] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2048, 336, thrd0.8, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/2wikimqa_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/gov_report_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/hotpotqa_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/lcc_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/multi_news_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/multifieldqa_en_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/musique_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/narrativeqa_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_count_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qasper_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qmsum_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/repobench-p_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/samsum_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/trec_0_480_32_2048_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/triviaqa_0_480_32_2048_0.8_336_rw32_p100.jsonl']
+MyAlg512-1024, 336, thrd0.9, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1024_0.9_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:19:21] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-1024, 336, thrd0.95, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1024_0.95_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:19:41] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2560, 336, thrd0.85, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2560_0.85_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:19:51] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:19:56] (num: 16, avg: 31.831875)
+{'hotpotqa': 32.03, '2wikimqa': 23.2, 'musique': 10.77, 'multifieldqa_en': 39.43, 'narrativeqa': 16.98, 'qasper': 25.0, 'gov_report': 25.7, 'qmsum': 21.07, 'multi_news': 24.86, 'triviaqa': 82.12, 'samsum': 37.34, 'trec': 63.5, 'passage_retrieval_en': 0.0, 'passage_count': 1.0, 'lcc': 53.86, 'repobench-p': 52.45}
+
+MyAlg512-2560, 336, thrd0.85, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2560_0.85_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:20:07] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2048, 336, thrd0.9, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2048_0.9_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:20:16] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-1024, 336, thrd0.95, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1024_0.95_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:20:17] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-1024, 336, thrd2, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1024_2.0_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:20:36] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2560, 336, thrd0.9, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2560_0.9_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:21:06] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2560, 336, thrd0.9, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2560_0.9_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:21:12] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2048, 336, thrd0.95, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2048_0.95_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:21:34] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2048, 336, thrd0.85, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2048_0.85_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:21:40] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2560, 336, thrd0.95, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2560_0.95_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:22:17] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-1024, 336, thrd2, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1024_2.0_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:22:19] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg256-1280, 336, thrd0.5, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1280_0.5_336_rw32_p0.jsonl']
+[2024-09-08 12:22:35] (num: 1, avg: 11.5)
+{'passage_retrieval_en': 11.5}
+
+MyAlg512-2048, 336, thrd0.9, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2048_0.9_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:22:38] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg256-1080, 336, thrd0.5, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1080_0.5_336_rw32_p0.jsonl']
+[2024-09-08 12:22:42] (num: 1, avg: 12.0)
+{'passage_retrieval_en': 12.0}
+
+MyAlg512-2048, 336, thrd2, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/2wikimqa_0_480_32_2048_2.0_336_rw32_p0.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/hotpotqa_0_480_32_2048_2.0_336_rw32_p0.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/multifieldqa_en_0_480_32_2048_2.0_336_rw32_p0.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/musique_0_480_32_2048_2.0_336_rw32_p0.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/narrativeqa_0_480_32_2048_2.0_336_rw32_p0.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2048_2.0_336_rw32_p0.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qasper_0_480_32_2048_2.0_336_rw32_p0.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qmsum_0_480_32_2048_2.0_336_rw32_p0.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/samsum_0_480_32_2048_2.0_336_rw32_p0.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/trec_0_480_32_2048_2.0_336_rw32_p0.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/triviaqa_0_480_32_2048_2.0_336_rw32_p0.jsonl']
+MyAlg256-1280, 336, thrd0.5, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1280_0.5_336_rw32_p100.jsonl']
+[2024-09-08 12:22:47] (num: 1, avg: 10.0)
+{'passage_retrieval_en': 10.0}
+
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:22:47] (num: 11, avg: 29.16181818181818)
+{'hotpotqa': 29.06, '2wikimqa': 20.75, 'musique': 9.74, 'multifieldqa_en': 34.86, 'narrativeqa': 14.77, 'qasper': 21.54, 'qmsum': 20.94, 'triviaqa': 78.92, 'samsum': 31.2, 'trec': 59.0, 'passage_retrieval_en': 0.0}
+
+MyAlg512-2560, 336, thrd0.95, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2560_0.95_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:22:59] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg256-1280, 336, thrd0.5, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1280_0.5_336_rw32_p100.jsonl']
+[2024-09-08 12:23:11] (num: 1, avg: 65.82)
+{'passage_retrieval_en': 65.82}
+
+MyAlg256-1024, 336, thrd0.5, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1024_0.5_336_rw32_p0.jsonl']
+[2024-09-08 12:23:29] (num: 1, avg: 66.35)
+{'passage_retrieval_en': 66.35}
+
+MyAlg256-768, 336, thrd0.5, protect_size100, dataset_subset111
+MyAlg256-1080, 336, thrd0.5, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_768_0.5_336_rw32_p100.jsonl']
+[2024-09-08 12:23:35] (num: 1, avg: 10.0)
+{'passage_retrieval_en': 10.0}
+
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1080_0.5_336_rw32_p100.jsonl']
+[2024-09-08 12:23:35] (num: 1, avg: 11.5)
+{'passage_retrieval_en': 11.5}
+
+MyAlg512-2560, 336, thrd2, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2560_2.0_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:23:40] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg512-2048, 336, thrd0.95, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2048_0.95_336_rw32_p100.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:23:45] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg256-1280, 336, thrd0.5, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1280_0.5_336_rw32_p0.jsonl']
+[2024-09-08 12:24:03] (num: 1, avg: 66.45)
+{'passage_retrieval_en': 66.45}
+
+MyAlg256-768, 336, thrd0.5, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_768_0.5_336_rw32_p0.jsonl']
+[2024-09-08 12:24:07] (num: 1, avg: 66.67)
+{'passage_retrieval_en': 66.67}
+
+MyAlg512-2560, 336, thrd2, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2560_2.0_336_rw32_p0.jsonl']
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:24:33] (num: 1, avg: 0.0)
+{'passage_retrieval_en': 0.0}
+
+MyAlg256-1024, 336, thrd0.5, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1024_0.5_336_rw32_p100.jsonl']
+[2024-09-08 12:24:38] (num: 1, avg: 66.5)
+{'passage_retrieval_en': 66.5}
+
+MyAlg256-768, 336, thrd0.5, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_768_0.5_336_rw32_p100.jsonl']
+[2024-09-08 12:25:05] (num: 1, avg: 66.67)
+{'passage_retrieval_en': 66.67}
+
+MyAlg512-2048, 336, thrd2, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/2wikimqa_0_480_32_2048_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/gov_report_0_480_32_2048_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/hotpotqa_0_480_32_2048_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/multifieldqa_en_0_480_32_2048_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/musique_0_480_32_2048_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/narrativeqa_0_480_32_2048_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_2048_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qasper_0_480_32_2048_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qmsum_0_480_32_2048_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/samsum_0_480_32_2048_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/trec_0_480_32_2048_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/triviaqa_0_480_32_2048_2.0_336_rw32_p100.jsonl']
+MyAlg256-768, 336, thrd0.5, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_768_0.5_336_rw32_p0.jsonl']
+[2024-09-08 12:25:51] (num: 1, avg: 10.5)
+{'passage_retrieval_en': 10.5}
+
+predicted dataset passage_retrieval_en is not enough
+predicted length: 1, total length: 200
+[2024-09-08 12:26:14] (num: 12, avg: 27.573333333333334)
+{'hotpotqa': 26.89, '2wikimqa': 20.58, 'musique': 8.45, 'multifieldqa_en': 32.63, 'narrativeqa': 12.37, 'qasper': 21.22, 'gov_report': 20.93, 'qmsum': 20.31, 'triviaqa': 77.5, 'samsum': 28.0, 'trec': 62.0, 'passage_retrieval_en': 0.0}
+
+MyAlg512-1536, 336, thrd0.5, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1536_0.5_336_rw32_p100.jsonl']
+[2024-09-08 12:34:45] (num: 1, avg: 9.0)
+{'passage_retrieval_en': 9.0}
+
+MyAlg512-1536, 336, thrd0.5, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1536_0.5_336_rw32_p0.jsonl']
+[2024-09-08 12:34:47] (num: 1, avg: 10.5)
+{'passage_retrieval_en': 10.5}
+
+MyAlg256-1280, 336, thrd0.55, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1280_0.55_336_rw32_p0.jsonl']
+[2024-09-08 12:47:48] (num: 1, avg: 11.5)
+{'passage_retrieval_en': 11.5}
+
+MyAlg256-1080, 336, thrd0.55, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1080_0.55_336_rw32_p0.jsonl']
+[2024-09-08 12:48:18] (num: 1, avg: 11.5)
+{'passage_retrieval_en': 11.5}
+
+MyAlg256-1280, 336, thrd0.55, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1280_0.55_336_rw32_p100.jsonl']
+[2024-09-08 12:48:31] (num: 1, avg: 11.5)
+{'passage_retrieval_en': 11.5}
+
+MyAlg256-1080, 336, thrd0.55, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1080_0.55_336_rw32_p100.jsonl']
+[2024-09-08 12:48:47] (num: 1, avg: 11.0)
+{'passage_retrieval_en': 11.0}
+
+MyAlg256-768, 336, thrd0.55, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_768_0.55_336_rw32_p100.jsonl']
+[2024-09-08 12:49:34] (num: 1, avg: 8.5)
+{'passage_retrieval_en': 8.5}
+
+MyAlg256-1280, 336, thrd0.55, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1280_0.55_336_rw32_p100.jsonl']
+[2024-09-08 12:51:34] (num: 1, avg: 66.33)
+{'passage_retrieval_en': 66.33}
+
+MyAlg256-1280, 336, thrd0.55, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1280_0.55_336_rw32_p0.jsonl']
+[2024-09-08 12:51:58] (num: 1, avg: 66.24)
+{'passage_retrieval_en': 66.24}
+
+MyAlg256-1024, 336, thrd0.55, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1024_0.55_336_rw32_p0.jsonl']
+[2024-09-08 12:52:24] (num: 1, avg: 66.5)
+{'passage_retrieval_en': 66.5}
+
+MyAlg256-768, 336, thrd0.55, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_768_0.55_336_rw32_p0.jsonl']
+[2024-09-08 12:52:39] (num: 1, avg: 9.0)
+{'passage_retrieval_en': 9.0}
+
+MyAlg256-768, 336, thrd0.55, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_768_0.55_336_rw32_p0.jsonl']
+[2024-09-08 12:53:24] (num: 1, avg: 66.67)
+{'passage_retrieval_en': 66.67}
+
+MyAlg256-768, 336, thrd0.55, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_768_0.55_336_rw32_p100.jsonl']
+[2024-09-08 12:55:03] (num: 1, avg: 66.67)
+{'passage_retrieval_en': 66.67}
+
+MyAlg256-1024, 336, thrd0.55, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1024_0.55_336_rw32_p100.jsonl']
+[2024-09-08 12:55:30] (num: 1, avg: 66.5)
+{'passage_retrieval_en': 66.5}
+
+MyAlg512-1536, 336, thrd0.55, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1536_0.55_336_rw32_p100.jsonl']
+[2024-09-08 13:00:18] (num: 1, avg: 8.5)
+{'passage_retrieval_en': 8.5}
+
+MyAlg512-1536, 336, thrd0.55, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1536_0.55_336_rw32_p0.jsonl']
+[2024-09-08 13:00:46] (num: 1, avg: 10.0)
+{'passage_retrieval_en': 10.0}
+
+MyAlg256-1080, 336, thrd0.6, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1080_0.6_336_rw32_p0.jsonl']
+[2024-09-08 13:12:47] (num: 1, avg: 11.0)
+{'passage_retrieval_en': 11.0}
+
+MyAlg256-1280, 336, thrd0.6, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1280_0.6_336_rw32_p0.jsonl']
+[2024-09-08 13:12:52] (num: 1, avg: 11.0)
+{'passage_retrieval_en': 11.0}
+
+MyAlg256-1280, 336, thrd0.6, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/2wikimqa_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/gov_report_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/hotpotqa_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/lcc_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/multi_news_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/multifieldqa_en_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/musique_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/narrativeqa_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_count_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qasper_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qmsum_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/repobench-p_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/samsum_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/trec_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/triviaqa_0_224_32_1280_0.6_336_rw32_p100.jsonl']
+MyAlg256-1080, 336, thrd0.6, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1080_0.6_336_rw32_p100.jsonl']
+[2024-09-08 13:14:11] (num: 1, avg: 11.0)
+{'passage_retrieval_en': 11.0}
+
+[2024-09-08 13:14:25] (num: 16, avg: 31.395)
+{'hotpotqa': 31.36, '2wikimqa': 22.98, 'musique': 11.07, 'multifieldqa_en': 39.44, 'narrativeqa': 15.25, 'qasper': 22.66, 'gov_report': 23.53, 'qmsum': 20.79, 'multi_news': 23.49, 'triviaqa': 79.48, 'samsum': 36.76, 'trec': 61.0, 'passage_retrieval_en': 9.5, 'passage_count': 0.0, 'lcc': 54.96, 'repobench-p': 50.05}
+
+MyAlg256-768, 336, thrd0.6, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_768_0.6_336_rw32_p100.jsonl']
+[2024-09-08 13:15:49] (num: 1, avg: 9.5)
+{'passage_retrieval_en': 9.5}
+
+MyAlg256-768, 336, thrd0.6, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_768_0.6_336_rw32_p0.jsonl']
+[2024-09-08 13:20:09] (num: 1, avg: 10.5)
+{'passage_retrieval_en': 10.5}
+
+MyAlg256-1280, 336, thrd0.6, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/2wikimqa_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/gov_report_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/hotpotqa_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/lcc_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/multi_news_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/multifieldqa_en_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/musique_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/narrativeqa_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_count_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qasper_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qmsum_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/repobench-p_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/samsum_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/trec_0_224_32_1280_0.6_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/triviaqa_0_224_32_1280_0.6_336_rw32_p100.jsonl']
+MyAlg256-1280, 336, thrd0.6, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1280_0.6_336_rw32_p0.jsonl']
+[2024-09-08 13:20:14] (num: 1, avg: 65.9)
+{'passage_retrieval_en': 65.9}
+
+MyAlg256-1024, 336, thrd0.6, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1024_0.6_336_rw32_p0.jsonl']
+[2024-09-08 13:20:35] (num: 1, avg: 66.5)
+{'passage_retrieval_en': 66.5}
+
+[2024-09-08 13:21:16] (num: 16, avg: 39.08125)
+{'hotpotqa': 44.19, '2wikimqa': 35.9, 'musique': 22.61, 'multifieldqa_en': 37.31, 'narrativeqa': 20.44, 'qasper': 27.47, 'gov_report': 21.61, 'qmsum': 21.95, 'multi_news': 23.91, 'triviaqa': 89.55, 'samsum': 39.68, 'trec': 62.5, 'passage_retrieval_en': 66.33, 'passage_count': 6.85, 'lcc': 55.55, 'repobench-p': 49.45}
+
+MyAlg256-768, 336, thrd0.6, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_768_0.6_336_rw32_p0.jsonl']
+[2024-09-08 13:21:53] (num: 1, avg: 66.67)
+{'passage_retrieval_en': 66.67}
+
+MyAlg256-768, 336, thrd0.6, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_768_0.6_336_rw32_p100.jsonl']
+[2024-09-08 13:24:46] (num: 1, avg: 66.67)
+{'passage_retrieval_en': 66.67}
+
+MyAlg512-1536, 336, thrd0.6, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1536_0.6_336_rw32_p100.jsonl']
+[2024-09-08 13:25:46] (num: 1, avg: 9.5)
+{'passage_retrieval_en': 9.5}
+
+MyAlg256-1024, 336, thrd0.6, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1024_0.6_336_rw32_p100.jsonl']
+[2024-09-08 13:25:50] (num: 1, avg: 66.5)
+{'passage_retrieval_en': 66.5}
+
+MyAlg512-1536, 336, thrd0.6, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1536_0.6_336_rw32_p0.jsonl']
+[2024-09-08 13:26:34] (num: 1, avg: 9.0)
+{'passage_retrieval_en': 9.0}
+
+MyAlg256-1080, 336, thrd0.65, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1080_0.65_336_rw32_p0.jsonl']
+[2024-09-08 13:37:17] (num: 1, avg: 9.5)
+{'passage_retrieval_en': 9.5}
+
+MyAlg256-1280, 336, thrd0.65, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1280_0.65_336_rw32_p0.jsonl']
+[2024-09-08 13:38:37] (num: 1, avg: 10.0)
+{'passage_retrieval_en': 10.0}
+
+MyAlg256-1280, 336, thrd0.65, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/2wikimqa_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/gov_report_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/hotpotqa_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/lcc_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/multi_news_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/multifieldqa_en_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/musique_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/narrativeqa_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_count_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qasper_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qmsum_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/repobench-p_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/samsum_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/trec_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/triviaqa_0_224_32_1280_0.65_336_rw32_p100.jsonl']
+MyAlg256-1080, 336, thrd0.65, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1080_0.65_336_rw32_p100.jsonl']
+[2024-09-08 13:40:19] (num: 1, avg: 11.0)
+{'passage_retrieval_en': 11.0}
+
+[2024-09-08 13:40:24] (num: 16, avg: 31.503750000000004)
+{'hotpotqa': 31.73, '2wikimqa': 23.12, 'musique': 11.36, 'multifieldqa_en': 39.93, 'narrativeqa': 15.39, 'qasper': 21.88, 'gov_report': 23.84, 'qmsum': 21.1, 'multi_news': 22.97, 'triviaqa': 78.53, 'samsum': 36.89, 'trec': 61.0, 'passage_retrieval_en': 10.5, 'passage_count': 0.0, 'lcc': 55.04, 'repobench-p': 50.78}
+
+MyAlg256-768, 336, thrd0.65, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_768_0.65_336_rw32_p100.jsonl']
+[2024-09-08 13:41:56] (num: 1, avg: 10.0)
+{'passage_retrieval_en': 10.0}
+
+MyAlg256-768, 336, thrd0.65, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_768_0.65_336_rw32_p0.jsonl']
+[2024-09-08 13:46:51] (num: 1, avg: 9.0)
+{'passage_retrieval_en': 9.0}
+
+MyAlg256-1280, 336, thrd0.65, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1280_0.65_336_rw32_p0.jsonl']
+[2024-09-08 13:48:37] (num: 1, avg: 65.9)
+{'passage_retrieval_en': 65.9}
+
+MyAlg256-1280, 336, thrd0.65, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/2wikimqa_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/gov_report_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/hotpotqa_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/lcc_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/multi_news_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/multifieldqa_en_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/musique_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/narrativeqa_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_count_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qasper_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qmsum_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/repobench-p_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/samsum_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/trec_0_224_32_1280_0.65_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/triviaqa_0_224_32_1280_0.65_336_rw32_p100.jsonl']
+MyAlg256-1024, 336, thrd0.65, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1024_0.65_336_rw32_p0.jsonl']
+[2024-09-08 13:49:59] (num: 1, avg: 66.25)
+{'passage_retrieval_en': 66.25}
+
+[2024-09-08 13:50:20] (num: 16, avg: 39.184999999999995)
+{'hotpotqa': 44.85, '2wikimqa': 36.1, 'musique': 22.54, 'multifieldqa_en': 36.08, 'narrativeqa': 20.75, 'qasper': 27.58, 'gov_report': 21.49, 'qmsum': 21.88, 'multi_news': 24.05, 'triviaqa': 89.55, 'samsum': 39.83, 'trec': 63.0, 'passage_retrieval_en': 66.24, 'passage_count': 7.22, 'lcc': 55.9, 'repobench-p': 49.9}
+
+MyAlg512-1536, 336, thrd0.65, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1536_0.65_336_rw32_p100.jsonl']
+[2024-09-08 13:51:20] (num: 1, avg: 10.0)
+{'passage_retrieval_en': 10.0}
+
+MyAlg256-768, 336, thrd0.65, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_768_0.65_336_rw32_p0.jsonl']
+[2024-09-08 13:51:43] (num: 1, avg: 66.67)
+{'passage_retrieval_en': 66.67}
+
+MyAlg512-1536, 336, thrd0.65, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1536_0.65_336_rw32_p0.jsonl']
+[2024-09-08 13:52:27] (num: 1, avg: 9.0)
+{'passage_retrieval_en': 9.0}
+
+MyAlg256-768, 336, thrd0.65, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_768_0.65_336_rw32_p100.jsonl']
+[2024-09-08 13:53:41] (num: 1, avg: 66.67)
+{'passage_retrieval_en': 66.67}
+
+MyAlg256-1024, 336, thrd0.65, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1024_0.65_336_rw32_p100.jsonl']
+[2024-09-08 13:55:31] (num: 1, avg: 66.25)
+{'passage_retrieval_en': 66.25}
+
+MyAlg256-1080, 336, thrd0.75, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1080_0.75_336_rw32_p0.jsonl']
+[2024-09-08 14:02:24] (num: 1, avg: 10.0)
+{'passage_retrieval_en': 10.0}
+
+MyAlg256-1280, 336, thrd0.75, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1280_0.75_336_rw32_p0.jsonl']
+[2024-09-08 14:04:21] (num: 1, avg: 10.0)
+{'passage_retrieval_en': 10.0}
+
+MyAlg256-1280, 336, thrd0.75, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/2wikimqa_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/gov_report_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/hotpotqa_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/lcc_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/multi_news_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/multifieldqa_en_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/musique_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/narrativeqa_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_count_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qasper_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qmsum_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/repobench-p_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/samsum_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/trec_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/triviaqa_0_224_32_1280_0.75_336_rw32_p100.jsonl']
+MyAlg256-1080, 336, thrd0.75, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1080_0.75_336_rw32_p100.jsonl']
+[2024-09-08 14:06:09] (num: 1, avg: 10.5)
+{'passage_retrieval_en': 10.5}
+
+[2024-09-08 14:06:28] (num: 16, avg: 31.169375000000002)
+{'hotpotqa': 31.21, '2wikimqa': 23.53, 'musique': 11.91, 'multifieldqa_en': 39.48, 'narrativeqa': 15.66, 'qasper': 21.19, 'gov_report': 23.47, 'qmsum': 21.11, 'multi_news': 23.17, 'triviaqa': 78.25, 'samsum': 35.93, 'trec': 60.0, 'passage_retrieval_en': 9.5, 'passage_count': 0.5, 'lcc': 53.71, 'repobench-p': 50.09}
+
+MyAlg256-768, 336, thrd0.75, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_768_0.75_336_rw32_p100.jsonl']
+[2024-09-08 14:10:39] (num: 1, avg: 8.92)
+{'passage_retrieval_en': 8.92}
+
+MyAlg256-1280, 336, thrd0.75, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1280_0.75_336_rw32_p0.jsonl']
+[2024-09-08 14:15:54] (num: 1, avg: 66.33)
+{'passage_retrieval_en': 66.33}
+
+MyAlg256-768, 336, thrd0.75, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_768_0.75_336_rw32_p0.jsonl']
+[2024-09-08 14:16:30] (num: 1, avg: 9.75)
+{'passage_retrieval_en': 9.75}
+
+MyAlg512-1536, 336, thrd0.75, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1536_0.75_336_rw32_p100.jsonl']
+[2024-09-08 14:17:12] (num: 1, avg: 7.5)
+{'passage_retrieval_en': 7.5}
+
+MyAlg256-1280, 336, thrd0.75, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/2wikimqa_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/gov_report_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/hotpotqa_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/lcc_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/multi_news_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/multifieldqa_en_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/musique_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/narrativeqa_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_count_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qasper_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qmsum_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/repobench-p_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/samsum_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/trec_0_224_32_1280_0.75_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/triviaqa_0_224_32_1280_0.75_336_rw32_p100.jsonl']
+MyAlg512-1536, 336, thrd0.75, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1536_0.75_336_rw32_p0.jsonl']
+[2024-09-08 14:18:27] (num: 1, avg: 8.0)
+{'passage_retrieval_en': 8.0}
+
+MyAlg256-1024, 336, thrd0.75, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1024_0.75_336_rw32_p0.jsonl']
+[2024-09-08 14:18:36] (num: 1, avg: 66.0)
+{'passage_retrieval_en': 66.0}
+
+[2024-09-08 14:19:07] (num: 16, avg: 39.089375)
+{'hotpotqa': 45.0, '2wikimqa': 35.52, 'musique': 22.3, 'multifieldqa_en': 35.38, 'narrativeqa': 20.39, 'qasper': 26.93, 'gov_report': 21.08, 'qmsum': 21.37, 'multi_news': 23.46, 'triviaqa': 89.58, 'samsum': 39.76, 'trec': 64.5, 'passage_retrieval_en': 66.33, 'passage_count': 6.89, 'lcc': 55.93, 'repobench-p': 51.01}
+
+MyAlg256-768, 336, thrd0.75, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_768_0.75_336_rw32_p0.jsonl']
+[2024-09-08 14:20:17] (num: 1, avg: 66.67)
+{'passage_retrieval_en': 66.67}
+
+MyAlg256-768, 336, thrd0.75, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_768_0.75_336_rw32_p100.jsonl']
+[2024-09-08 14:22:45] (num: 1, avg: 66.67)
+{'passage_retrieval_en': 66.67}
+
+MyAlg256-1024, 336, thrd0.75, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1024_0.75_336_rw32_p100.jsonl']
+[2024-09-08 14:24:36] (num: 1, avg: 66.25)
+{'passage_retrieval_en': 66.25}
+
+MyAlg256-1080, 336, thrd0.8, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1080_0.8_336_rw32_p0.jsonl']
+[2024-09-08 14:27:41] (num: 1, avg: 10.0)
+{'passage_retrieval_en': 10.0}
+
+MyAlg256-1280, 336, thrd0.8, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1280_0.8_336_rw32_p0.jsonl']
+[2024-09-08 14:29:36] (num: 1, avg: 9.5)
+{'passage_retrieval_en': 9.5}
+
+MyAlg256-1280, 336, thrd0.8, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/2wikimqa_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/gov_report_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/hotpotqa_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/lcc_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/multi_news_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/multifieldqa_en_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/musique_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/narrativeqa_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_count_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qasper_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qmsum_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/repobench-p_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/samsum_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/trec_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/triviaqa_0_224_32_1280_0.8_336_rw32_p100.jsonl']
+[2024-09-08 14:33:04] (num: 16, avg: 30.65)
+{'hotpotqa': 30.37, '2wikimqa': 23.08, 'musique': 11.62, 'multifieldqa_en': 38.0, 'narrativeqa': 15.21, 'qasper': 21.69, 'gov_report': 22.87, 'qmsum': 21.48, 'multi_news': 22.56, 'triviaqa': 78.74, 'samsum': 35.64, 'trec': 58.5, 'passage_retrieval_en': 9.5, 'passage_count': 0.56, 'lcc': 50.49, 'repobench-p': 50.09}
+
+MyAlg256-1080, 336, thrd0.8, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1080_0.8_336_rw32_p100.jsonl']
+[2024-09-08 14:35:19] (num: 1, avg: 8.0)
+{'passage_retrieval_en': 8.0}
+
+MyAlg512-1536, 336, thrd0.8, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1536_0.8_336_rw32_p100.jsonl']
+[2024-09-08 14:43:39] (num: 1, avg: 8.0)
+{'passage_retrieval_en': 8.0}
+
+MyAlg256-1280, 336, thrd0.8, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1280_0.8_336_rw32_p0.jsonl']
+[2024-09-08 14:43:44] (num: 1, avg: 66.33)
+{'passage_retrieval_en': 66.33}
+
+MyAlg512-1536, 336, thrd0.8, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1536_0.8_336_rw32_p0.jsonl']
+[2024-09-08 14:44:38] (num: 1, avg: 8.5)
+{'passage_retrieval_en': 8.5}
+
+MyAlg256-1280, 336, thrd0.8, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/2wikimqa_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/gov_report_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/hotpotqa_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/lcc_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/multi_news_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/multifieldqa_en_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/musique_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/narrativeqa_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_count_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qasper_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qmsum_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/repobench-p_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/samsum_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/trec_0_224_32_1280_0.8_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/triviaqa_0_224_32_1280_0.8_336_rw32_p100.jsonl']
+MyAlg256-768, 336, thrd0.8, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_768_0.8_336_rw32_p100.jsonl']
+[2024-09-08 14:46:36] (num: 1, avg: 8.5)
+{'passage_retrieval_en': 8.5}
+
+MyAlg256-1024, 336, thrd0.8, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1024_0.8_336_rw32_p0.jsonl']
+[2024-09-08 14:47:05] (num: 1, avg: 66.0)
+{'passage_retrieval_en': 66.0}
+
+[2024-09-08 14:47:35] (num: 16, avg: 39.18625)
+{'hotpotqa': 45.39, '2wikimqa': 35.79, 'musique': 22.59, 'multifieldqa_en': 35.22, 'narrativeqa': 20.13, 'qasper': 27.32, 'gov_report': 21.16, 'qmsum': 21.88, 'multi_news': 23.66, 'triviaqa': 89.24, 'samsum': 39.53, 'trec': 64.5, 'passage_retrieval_en': 66.33, 'passage_count': 6.79, 'lcc': 56.69, 'repobench-p': 50.76}
+
+MyAlg256-768, 336, thrd0.8, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_768_0.8_336_rw32_p0.jsonl']
+[2024-09-08 14:48:34] (num: 1, avg: 66.67)
+{'passage_retrieval_en': 66.67}
+
+MyAlg256-768, 336, thrd0.8, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_768_0.8_336_rw32_p0.jsonl']
+[2024-09-08 14:50:26] (num: 1, avg: 10.42)
+{'passage_retrieval_en': 10.42}
+
+MyAlg256-768, 336, thrd0.8, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_768_0.8_336_rw32_p100.jsonl']
+[2024-09-08 14:52:40] (num: 1, avg: 66.67)
+{'passage_retrieval_en': 66.67}
+
+MyAlg256-1024, 336, thrd0.8, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1024_0.8_336_rw32_p100.jsonl']
+[2024-09-08 14:53:40] (num: 1, avg: 66.25)
+{'passage_retrieval_en': 66.25}
+
+MyAlg256-1080, 336, thrd0.85, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1080_0.85_336_rw32_p0.jsonl']
+[2024-09-08 14:58:25] (num: 1, avg: 9.0)
+{'passage_retrieval_en': 9.0}
+
+MyAlg256-1280, 336, thrd0.85, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1280_0.85_336_rw32_p0.jsonl']
+[2024-09-08 14:58:44] (num: 1, avg: 8.75)
+{'passage_retrieval_en': 8.75}
+
+MyAlg256-1280, 336, thrd0.85, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1280_0.85_336_rw32_p100.jsonl']
+[2024-09-08 15:06:29] (num: 1, avg: 7.67)
+{'passage_retrieval_en': 7.67}
+
+MyAlg512-1536, 336, thrd0.85, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1536_0.85_336_rw32_p100.jsonl']
+[2024-09-08 15:09:55] (num: 1, avg: 8.5)
+{'passage_retrieval_en': 8.5}
+
+MyAlg256-1280, 336, thrd0.85, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1280_0.85_336_rw32_p0.jsonl']
+[2024-09-08 15:10:29] (num: 1, avg: 66.33)
+{'passage_retrieval_en': 66.33}
+
+MyAlg512-1536, 336, thrd0.85, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1536_0.85_336_rw32_p0.jsonl']
+[2024-09-08 15:11:16] (num: 1, avg: 8.0)
+{'passage_retrieval_en': 8.0}
+
+MyAlg256-1080, 336, thrd0.85, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1080_0.85_336_rw32_p100.jsonl']
+[2024-09-08 15:11:45] (num: 1, avg: 6.42)
+{'passage_retrieval_en': 6.42}
+
+MyAlg256-1280, 336, thrd0.85, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1280_0.85_336_rw32_p100.jsonl']
+[2024-09-08 15:14:52] (num: 1, avg: 66.08)
+{'passage_retrieval_en': 66.08}
+
+MyAlg256-1024, 336, thrd0.85, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1024_0.85_336_rw32_p0.jsonl']
+[2024-09-08 15:15:11] (num: 1, avg: 66.5)
+{'passage_retrieval_en': 66.5}
+
+MyAlg256-768, 336, thrd0.85, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_768_0.85_336_rw32_p0.jsonl']
+[2024-09-08 15:16:43] (num: 1, avg: 66.67)
+{'passage_retrieval_en': 66.67}
+
+MyAlg256-768, 336, thrd0.85, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_768_0.85_336_rw32_p100.jsonl']
+[2024-09-08 15:21:50] (num: 1, avg: 66.67)
+{'passage_retrieval_en': 66.67}
+
+MyAlg256-1024, 336, thrd0.85, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1024_0.85_336_rw32_p100.jsonl']
+[2024-09-08 15:22:27] (num: 1, avg: 66.5)
+{'passage_retrieval_en': 66.5}
+
+MyAlg256-768, 336, thrd0.85, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_768_0.85_336_rw32_p100.jsonl']
+[2024-09-08 15:27:36] (num: 1, avg: 3.25)
+{'passage_retrieval_en': 3.25}
+
+MyAlg256-768, 336, thrd0.85, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_768_0.85_336_rw32_p0.jsonl']
+[2024-09-08 15:31:29] (num: 1, avg: 6.25)
+{'passage_retrieval_en': 6.25}
+
+MyAlg256-1280, 336, thrd0.9, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1280_0.9_336_rw32_p0.jsonl']
+[2024-09-08 15:32:50] (num: 1, avg: 9.67)
+{'passage_retrieval_en': 9.67}
+
+MyAlg256-1080, 336, thrd0.9, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1080_0.9_336_rw32_p0.jsonl']
+[2024-09-08 15:32:59] (num: 1, avg: 7.67)
+{'passage_retrieval_en': 7.67}
+
+MyAlg256-1280, 336, thrd0.9, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1280_0.9_336_rw32_p0.jsonl']
+[2024-09-08 15:37:15] (num: 1, avg: 66.33)
+{'passage_retrieval_en': 66.33}
+
+MyAlg512-1536, 336, thrd0.9, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1536_0.9_336_rw32_p100.jsonl']
+[2024-09-08 15:37:24] (num: 1, avg: 8.0)
+{'passage_retrieval_en': 8.0}
+
+MyAlg512-1536, 336, thrd0.9, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1536_0.9_336_rw32_p0.jsonl']
+[2024-09-08 15:37:43] (num: 1, avg: 8.0)
+{'passage_retrieval_en': 8.0}
+
+MyAlg256-1280, 336, thrd0.9, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1280_0.9_336_rw32_p100.jsonl']
+[2024-09-08 15:40:26] (num: 1, avg: 4.08)
+{'passage_retrieval_en': 4.08}
+
+MyAlg256-1280, 336, thrd0.9, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1280_0.9_336_rw32_p100.jsonl']
+[2024-09-08 15:41:48] (num: 1, avg: 66.33)
+{'passage_retrieval_en': 66.33}
+
+MyAlg256-1024, 336, thrd0.9, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1024_0.9_336_rw32_p0.jsonl']
+[2024-09-08 15:42:33] (num: 1, avg: 66.5)
+{'passage_retrieval_en': 66.5}
+
+MyAlg256-768, 336, thrd0.9, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_768_0.9_336_rw32_p0.jsonl']
+[2024-09-08 15:44:35] (num: 1, avg: 66.67)
+{'passage_retrieval_en': 66.67}
+
+MyAlg256-1080, 336, thrd0.9, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1080_0.9_336_rw32_p100.jsonl']
+[2024-09-08 15:45:04] (num: 1, avg: 6.17)
+{'passage_retrieval_en': 6.17}
+
+MyAlg256-768, 336, thrd0.9, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_768_0.9_336_rw32_p100.jsonl']
+[2024-09-08 15:50:16] (num: 1, avg: 66.67)
+{'passage_retrieval_en': 66.67}
+
+MyAlg256-1024, 336, thrd0.9, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1024_0.9_336_rw32_p100.jsonl']
+[2024-09-08 15:50:56] (num: 1, avg: 66.5)
+{'passage_retrieval_en': 66.5}
+
+MyAlg256-1280, 336, thrd0.95, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1280_0.95_336_rw32_p0.jsonl']
+[2024-09-08 16:03:08] (num: 1, avg: 66.42)
+{'passage_retrieval_en': 66.42}
+
+MyAlg256-768, 336, thrd0.9, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_768_0.9_336_rw32_p100.jsonl']
+[2024-09-08 16:04:15] (num: 1, avg: 4.0)
+{'passage_retrieval_en': 4.0}
+
+MyAlg512-1536, 336, thrd0.95, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1536_0.95_336_rw32_p100.jsonl']
+[2024-09-08 16:04:16] (num: 1, avg: 9.5)
+{'passage_retrieval_en': 9.5}
+
+MyAlg256-1080, 336, thrd0.95, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1080_0.95_336_rw32_p0.jsonl']
+[2024-09-08 16:04:40] (num: 1, avg: 6.58)
+{'passage_retrieval_en': 6.58}
+
+MyAlg512-1536, 336, thrd0.95, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1536_0.95_336_rw32_p0.jsonl']
+[2024-09-08 16:05:59] (num: 1, avg: 8.5)
+{'passage_retrieval_en': 8.5}
+
+MyAlg256-1280, 336, thrd0.95, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1280_0.95_336_rw32_p0.jsonl']
+[2024-09-08 16:07:30] (num: 1, avg: 4.0)
+{'passage_retrieval_en': 4.0}
+
+MyAlg256-1280, 336, thrd0.95, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1280_0.95_336_rw32_p100.jsonl']
+[2024-09-08 16:07:41] (num: 1, avg: 66.33)
+{'passage_retrieval_en': 66.33}
+
+MyAlg256-1024, 336, thrd0.95, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1024_0.95_336_rw32_p0.jsonl']
+[2024-09-08 16:08:59] (num: 1, avg: 66.5)
+{'passage_retrieval_en': 66.5}
+
+MyAlg256-768, 336, thrd0.95, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_768_0.95_336_rw32_p0.jsonl']
+[2024-09-08 16:11:33] (num: 1, avg: 66.67)
+{'passage_retrieval_en': 66.67}
+
+MyAlg256-1280, 336, thrd0.95, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1280_0.95_336_rw32_p100.jsonl']
+[2024-09-08 16:14:20] (num: 1, avg: 3.92)
+{'passage_retrieval_en': 3.92}
+
+MyAlg256-768, 336, thrd0.9, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_768_0.9_336_rw32_p0.jsonl']
+[2024-09-08 16:16:17] (num: 1, avg: 1.5)
+{'passage_retrieval_en': 1.5}
+
+MyAlg256-1024, 336, thrd0.95, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1024_0.95_336_rw32_p100.jsonl']
+[2024-09-08 16:17:55] (num: 1, avg: 66.5)
+{'passage_retrieval_en': 66.5}
+
+MyAlg256-768, 336, thrd0.95, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_768_0.95_336_rw32_p100.jsonl']
+[2024-09-08 16:18:25] (num: 1, avg: 66.67)
+{'passage_retrieval_en': 66.67}
+
+MyAlg256-1080, 336, thrd0.95, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1080_0.95_336_rw32_p100.jsonl']
+[2024-09-08 16:19:26] (num: 1, avg: 5.0)
+{'passage_retrieval_en': 5.0}
+
+MyAlg256-1280, 336, thrd2, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1280_2.0_336_rw32_p0.jsonl']
+[2024-09-08 16:28:24] (num: 1, avg: 66.33)
+{'passage_retrieval_en': 66.33}
+
+MyAlg256-1280, 336, thrd2, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/2wikimqa_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/gov_report_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/hotpotqa_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/lcc_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/multi_news_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/multifieldqa_en_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/musique_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/narrativeqa_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_count_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qasper_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qmsum_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/repobench-p_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/samsum_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/trec_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/triviaqa_0_224_32_1280_2.0_336_rw32_p100.jsonl']
+[2024-09-08 16:34:46] (num: 16, avg: 38.756875)
+{'hotpotqa': 44.26, '2wikimqa': 34.76, 'musique': 22.44, 'multifieldqa_en': 35.36, 'narrativeqa': 19.57, 'qasper': 27.3, 'gov_report': 20.47, 'qmsum': 21.4, 'multi_news': 23.48, 'triviaqa': 88.69, 'samsum': 39.39, 'trec': 59.5, 'passage_retrieval_en': 66.33, 'passage_count': 7.16, 'lcc': 57.46, 'repobench-p': 52.54}
+
+MyAlg256-1024, 336, thrd2, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1024_2.0_336_rw32_p0.jsonl']
+[2024-09-08 16:34:55] (num: 1, avg: 66.5)
+{'passage_retrieval_en': 66.5}
+
+MyAlg512-1536, 336, thrd2, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1536_2.0_336_rw32_p100.jsonl']
+[2024-09-08 16:35:17] (num: 1, avg: 8.0)
+{'passage_retrieval_en': 8.0}
+
+MyAlg512-1536, 336, thrd2, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_480_32_1536_2.0_336_rw32_p0.jsonl']
+[2024-09-08 16:36:40] (num: 1, avg: 8.0)
+{'passage_retrieval_en': 8.0}
+
+MyAlg256-768, 336, thrd2, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_768_2.0_336_rw32_p0.jsonl']
+[2024-09-08 16:37:39] (num: 1, avg: 66.67)
+{'passage_retrieval_en': 66.67}
+
+MyAlg256-768, 336, thrd0.95, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_768_0.95_336_rw32_p100.jsonl']
+[2024-09-08 16:38:34] (num: 1, avg: 5.75)
+{'passage_retrieval_en': 5.75}
+
+MyAlg256-1080, 336, thrd2, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1080_2.0_336_rw32_p0.jsonl']
+[2024-09-08 16:39:13] (num: 1, avg: 4.5)
+{'passage_retrieval_en': 4.5}
+
+MyAlg256-1024, 336, thrd2, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/2wikimqa_0_224_32_1024_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/gov_report_0_224_32_1024_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/hotpotqa_0_224_32_1024_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/multifieldqa_en_0_224_32_1024_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/musique_0_224_32_1024_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/narrativeqa_0_224_32_1024_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_1024_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qasper_0_224_32_1024_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qmsum_0_224_32_1024_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/samsum_0_224_32_1024_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/trec_0_224_32_1024_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/triviaqa_0_224_32_1024_2.0_336_rw32_p100.jsonl']
+predicted dataset gov_report is not enough
+predicted length: 101, total length: 200
+[2024-09-08 16:45:22] (num: 12, avg: 39.99333333333333)
+{'hotpotqa': 44.38, '2wikimqa': 36.73, 'musique': 22.75, 'multifieldqa_en': 34.36, 'narrativeqa': 19.73, 'qasper': 27.09, 'gov_report': 20.41, 'qmsum': 21.53, 'triviaqa': 88.63, 'samsum': 39.31, 'trec': 58.5, 'passage_retrieval_en': 66.5}
+
+MyAlg256-768, 336, thrd2, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/2wikimqa_0_224_32_768_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/gov_report_0_224_32_768_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/hotpotqa_0_224_32_768_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/multifieldqa_en_0_224_32_768_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/musique_0_224_32_768_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/narrativeqa_0_224_32_768_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/passage_retrieval_en_0_224_32_768_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qasper_0_224_32_768_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/qmsum_0_224_32_768_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/samsum_0_224_32_768_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/trec_0_224_32_768_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/Meta-Llama-3-8B-Instruct_MyAlg/triviaqa_0_224_32_768_2.0_336_rw32_p100.jsonl']
+predicted dataset gov_report is not enough
+predicted length: 106, total length: 200
+[2024-09-08 16:45:50] (num: 12, avg: 40.0025)
+{'hotpotqa': 44.46, '2wikimqa': 37.09, 'musique': 22.3, 'multifieldqa_en': 34.97, 'narrativeqa': 19.6, 'qasper': 26.62, 'gov_report': 20.61, 'qmsum': 21.64, 'triviaqa': 88.68, 'samsum': 39.39, 'trec': 58.0, 'passage_retrieval_en': 66.67}
+
+MyAlg256-1280, 336, thrd2, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/2wikimqa_0_224_32_1280_2.0_336_rw32_p0.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/hotpotqa_0_224_32_1280_2.0_336_rw32_p0.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/multifieldqa_en_0_224_32_1280_2.0_336_rw32_p0.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/musique_0_224_32_1280_2.0_336_rw32_p0.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/narrativeqa_0_224_32_1280_2.0_336_rw32_p0.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1280_2.0_336_rw32_p0.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qasper_0_224_32_1280_2.0_336_rw32_p0.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qmsum_0_224_32_1280_2.0_336_rw32_p0.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/samsum_0_224_32_1280_2.0_336_rw32_p0.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/trec_0_224_32_1280_2.0_336_rw32_p0.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/triviaqa_0_224_32_1280_2.0_336_rw32_p0.jsonl']
+predicted dataset hotpotqa is not enough
+predicted length: 79, total length: 200
+[2024-09-08 16:46:17] (num: 11, avg: 18.58727272727273)
+{'hotpotqa': 18.29, '2wikimqa': 15.36, 'musique': 4.18, 'multifieldqa_en': 16.67, 'narrativeqa': 10.77, 'qasper': 10.04, 'qmsum': 15.09, 'triviaqa': 51.16, 'samsum': 19.82, 'trec': 41.0, 'passage_retrieval_en': 2.08}
+
+MyAlg256-768, 336, thrd0.95, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_768_0.95_336_rw32_p0.jsonl']
+[2024-09-08 16:52:41] (num: 1, avg: 3.58)
+{'passage_retrieval_en': 3.58}
+
+MyAlg256-1280, 336, thrd2, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/2wikimqa_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/gov_report_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/hotpotqa_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/multifieldqa_en_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/musique_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/narrativeqa_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qasper_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/qmsum_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/samsum_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/trec_0_224_32_1280_2.0_336_rw32_p100.jsonl', 'outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/triviaqa_0_224_32_1280_2.0_336_rw32_p100.jsonl']
+[2024-09-08 16:54:07] (num: 12, avg: 17.22416666666667)
+{'hotpotqa': 20.1, '2wikimqa': 15.45, 'musique': 4.72, 'multifieldqa_en': 17.62, 'narrativeqa': 6.06, 'qasper': 10.02, 'gov_report': 3.89, 'qmsum': 14.86, 'triviaqa': 46.93, 'samsum': 21.46, 'trec': 43.5, 'passage_retrieval_en': 2.08}
+
+MyAlg256-1080, 336, thrd2, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_1080_2.0_336_rw32_p100.jsonl']
+[2024-09-08 16:54:11] (num: 1, avg: 4.5)
+{'passage_retrieval_en': 4.5}
+
+MyAlg256-768, 336, thrd2, protect_size100, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_768_2.0_336_rw32_p100.jsonl']
+[2024-09-08 17:15:23] (num: 1, avg: 3.75)
+{'passage_retrieval_en': 3.75}
+
+MyAlg256-768, 336, thrd2, protect_size0, dataset_subset111
+Evaluating on: ['outputs/eval_longbench/pred/longchat-7b-v1.5-32k_MyAlg/passage_retrieval_en_0_224_32_768_2.0_336_rw32_p0.jsonl']
+[2024-09-08 17:28:51] (num: 1, avg: 3.75)
+{'passage_retrieval_en': 3.75}
+
+
+####################### 以上是用former+recent，效果都拉，重新换former+
+
+
+

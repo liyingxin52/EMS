@@ -1,0 +1,699 @@
+import os
+import pdb
+import copy
+import time
+# import warnings
+
+import math
+import numpy as np
+from dataclasses import dataclass
+from typing import Optional, Tuple, Union
+
+import torch
+from torch import nn
+import torch.utils.checkpoint
+import torch.nn.functional as F
+from torch.cuda.amp import autocast
+from torch.nn import BCEWithLogitsLoss, CrossEntropyLoss, MSELoss
+
+from transformers.models.llama.configuration_llama import LlamaConfig
+
+__all__ = ['convert_kvcache_llama_MyAlg', 'MyAlgLlamaAttention_streaming']
+
+"""
+----------------------------------------------------------------------------
+New implementation.
+Ref: streaming, utils_real_drop/modify_llama.py
+"""
+
+from transformers.models.llama.modeling_llama import (
+    LlamaAttention,
+    rotate_half,
+    apply_rotary_pos_emb,
+    LlamaRotaryEmbedding,
+    apply_rotary_pos_emb,
+    LlamaForCausalLM,
+    LlamaLinearScalingRotaryEmbedding,
+    LlamaDynamicNTKScalingRotaryEmbedding,
+)
+
+def repeat_kv(hidden_states: torch.Tensor, n_rep: int) -> torch.Tensor:
+    """
+    This is the equivalent of torch.repeat_interleave(x, dim=1, repeats=n_rep). The hidden states go from (batch,
+    num_key_value_heads, seqlen, head_dim) to (batch, num_attention_heads, seqlen, head_dim)
+    """
+    batch, num_key_value_heads, slen, head_dim = hidden_states.shape
+    if n_rep == 1:
+        return hidden_states
+    hidden_states = hidden_states[:, :, None, :, :].expand(batch, num_key_value_heads, n_rep, slen, head_dim)
+    return hidden_states.reshape(batch, num_key_value_heads * n_rep, slen, head_dim)
+
+
+def _make_causal_mask(
+        bsz: int, tgt_len: int, past_key_values_length: int, dtype: torch.dtype, device: torch.device):
+    """
+    Make causal mask used for bi-directional self-attention.
+
+    torch.full, 创建一个张量（tensor），该张量的所有元素都被设置为指定的填充值
+    a.size(-1), 获取 a 最后一个维度的大小
+    masked_fill_ 是一个原地操作（in-place operation），它会修改 mask 张量本身
+    mask[None, None, :, :] 用于给 mask 张量增加两个新的维度，并将其余的维度保持不变
+    .expand() 方法用于扩展张量的形状。返回一个新的视图，其中原始数据被“广播”以匹配新的形状。被广播的维度必须为 1
+
+    填充最小负数：
+        通常将被屏蔽的位置设置为一个较大的负数，而不是直接设置为0。
+        这是因为在Softmax函数中，较大的负数会被映射到接近于0的概率，而0则会被映射到接近于0.5的概率，
+        这样就可以有效地将被屏蔽位置的注意力权重置为接近于0。
+    """
+    mask = torch.full((tgt_len, tgt_len), torch.finfo(dtype).min,
+                      device=device)  # 创建一个 `tgt_len x tgt_len` 的矩阵，其中所有的值都是 `dtype` 类型的最小值
+    mask_cond = torch.arange(mask.size(-1), device=device)  # 创建一个从 0 到 `tgt_len-1` 的序列，用于后续的条件判断
+    mask.masked_fill_(mask_cond < (mask_cond + 1).view(mask.size(-1), 1), 0)  # 将掩码矩阵的对角线及其下方的所有值设置为 0
+    mask = mask.to(dtype)
+
+    if past_key_values_length > 0:
+        mask = torch.cat([torch.zeros(tgt_len, past_key_values_length, dtype=dtype, device=device), mask], dim=-1)
+        # ((tgt_len+past_key_values_length), tgt_len)
+    return mask[None, None, :, :].expand(bsz, 1, tgt_len, tgt_len + past_key_values_length)
+
+
+def apply_rotary_pos_emb_single(x, cos, sin, position_ids):
+    # .squeeze() 函数用于移除张量中所有大小为1的维度。
+    # 比如 .squeeze(1)，它只会移除指定索引位置（在这个例子中是第二个维度，索引从0开始）的大小为1的维度。
+    # .squeeze(1).squeeze(0) 这个操作序列首先移除第二个维度（如果它的大小为1），然后移除第一个维度（如果它的大小也为1）
+
+    # The first two dimensions of cos and sin are always 1, so we can `squeeze` them.
+    cos = cos.squeeze(1).squeeze(0)  # [seq_len, dim]
+    sin = sin.squeeze(1).squeeze(0)  # [seq_len, dim]
+    cos = cos[position_ids].unsqueeze(1)  # [bs, 1, seq_len, dim]
+    sin = sin[position_ids].unsqueeze(1)  # [bs, 1, seq_len, dim]
+    x_embed = (x * cos) + (rotate_half(x) * sin)
+    return x_embed
+
+class MergeKVCache_LayerWise:
+    def __init__(
+            self,
+            hh_size=128,
+            recent_size=128,
+            max_seq_len=1000,
+            sim_thrd=0,
+            protect_size=0,
+            recent_win=32,
+            kernel_size=7,
+            k_seq_dim=2,
+            v_seq_dim=2,
+    ):
+        # print(f"H2OKVCache-LayerWise: {hh_size}, {recent_size}")
+        self.hh_size = hh_size
+        self.recent_size = recent_size
+        self.cache_size = hh_size + recent_size  # not consider sink here
+        self.sim_thrd = sim_thrd
+        self.protect_size = protect_size
+        self.recent_win = recent_win
+        self.max_seq_len = max_seq_len
+        self.expand_size = self.max_seq_len - self.cache_size
+        self.k_seq_dim = k_seq_dim
+        self.v_seq_dim = v_seq_dim
+        self.seq_score = None
+        self.past_recent_score = None
+        self.cur_recent_score = None
+        self.recent_acc_num = None
+        self.kernel_size = kernel_size
+
+        self.prefilling = True
+
+    def _update_seq_score(self, attn_score_cache):
+        # update seq_score
+
+        bsz, num_heads, num_new_tokens, seq_len = attn_score_cache.shape
+
+        if self.seq_score is None:
+            self.seq_score = attn_score_cache[:, :, :, :].sum(2)
+            if num_new_tokens > self.cache_size:
+                self.past_recent_score = attn_score_cache[:, :, -self.recent_win:, :].sum(2)
+                self.cur_recent_score = torch.zeros_like(self.past_recent_score)
+                self.recent_acc_num = 0
+
+        else:
+            if self.past_recent_score is None:
+                attn_score_cache = attn_score_cache.sum(2)
+                attn_score_cache[:, :, :-num_new_tokens] += self.seq_score
+                self.seq_score = attn_score_cache
+                if attn_score_cache.shape[-1] > self.cache_size - self.recent_size:
+                    self.past_recent_score = torch.zeros_like(self.seq_score)
+                    self.cur_recent_score = torch.zeros_like(self.seq_score)
+                    self.recent_acc_num = 0
+            else:
+                attn_score_cache = attn_score_cache.sum(2)
+
+                attn_score_cache2 = torch.empty_like(attn_score_cache)
+                attn_score_cache2.copy_(attn_score_cache)
+                attn_score_cache3 = torch.empty_like(attn_score_cache)
+                attn_score_cache3.copy_(attn_score_cache)
+
+                attn_score_cache[:, :, :-num_new_tokens] += self.seq_score
+                self.seq_score = attn_score_cache
+                attn_score_cache2[:, :, :-num_new_tokens] += self.past_recent_score
+                self.past_recent_score = attn_score_cache2
+                attn_score_cache3[:, :, :-num_new_tokens] += self.cur_recent_score
+                self.cur_recent_score = attn_score_cache3
+
+                self.recent_acc_num += 1
+                if self.recent_acc_num == self.recent_win:
+                    self.past_recent_score.copy_(self.cur_recent_score)
+                    self.cur_recent_score.zero_()
+                    self.recent_acc_num = 0
+
+    def _cal_new_score(self):
+        ratio = (torch.mean(self.past_recent_score[:, :, :-self.recent_size], dim=-1, keepdim=True) /
+                 torch.mean(self.seq_score[:, :, :-self.recent_size], dim=-1, keepdim=True))
+        new_score = torch.max(self.past_recent_score, self.seq_score * ratio)
+        new_score = F.avg_pool1d(new_score, kernel_size=self.kernel_size, padding=self.kernel_size // 2, stride=1)
+
+        return new_score
+
+    def _kv_level_prune(self, kv, new_score):
+        idx_keep = torch.topk(input=new_score[:, :, :-self.recent_size],
+                                  k=self.hh_size + self.expand_size)[1].sort(dim=-1)[0].long()
+
+        stacked_scores = torch.stack((
+            self.seq_score[:, :, :-self.recent_size],
+            self.past_recent_score[:, :, :-self.recent_size],
+            self.cur_recent_score[:, :, :-self.recent_size],
+            new_score[:, :, :-self.recent_size]
+        ), dim=0)
+        gathered_scores = torch.gather(stacked_scores, 3, idx_keep.unsqueeze(0).expand(4, -1, -1, -1))
+        self.seq_score = torch.cat((gathered_scores[0], self.seq_score[:, :, -self.recent_size:]), dim=-1)
+        self.past_recent_score = torch.cat((gathered_scores[1], self.past_recent_score[:, :, -self.recent_size:]), dim=-1)
+        self.cur_recent_score = torch.cat((gathered_scores[2], self.cur_recent_score[:, :, -self.recent_size:]), dim=-1)
+        new_score = torch.cat((gathered_scores[3], new_score[:, :, -self.recent_size:]), dim=-1)
+
+        kv = torch.gather(kv, 3, idx_keep.unsqueeze(-1).unsqueeze(0).expand(2, -1, -1, -1, kv.shape[-1]))
+
+        return kv, new_score
+
+    # def _cal_kv_score(self, prefilling, tomerge_size, new_score):
+    #     recent_kv_score = self.past_recent_score[:, :, :-self.recent_size]
+    #     new_kv_score = new_score[:, :, :-self.recent_size]
+    #
+    #     # 在确定了merge情况后，然后对self.xx_score也做merge比较合适
+    #
+    #     # bsz, num_heads, seq_len = self.seq_score.shape
+    #     # if prefilling:
+    #     #     recent_kv_score = (torch.cat((torch.zeros_like(self.past_recent_score[:, :, 0:1]),
+    #     #                                   self.past_recent_score[:, :, :-self.recent_size]), dim=2)
+    #     #                        + torch.finfo(self.past_recent_score.dtype).tiny)
+    #     #     new_kv_score = (torch.cat((torch.zeros_like(new_score[:, :, 0:1]),
+    #     #                                new_score[:, :, :-self.recent_size]), dim=2)
+    #     #                     + torch.finfo(new_score.dtype).tiny)
+    #     # else:
+    #     #     recent_kv_score = torch.zeros((bsz, num_heads, self.hh_size + tomerge_size + 1),
+    #     #                            device=self.past_recent_score.device, dtype=self.past_recent_score.dtype)
+    #     #     recent_kv_score.scatter_add_(dim=2, index=(pos_lut + 1).long(),
+    #     #                           src=self.past_recent_score[:, :, :-self.recent_size])
+    #     #     new_kv_score = torch.zeros((bsz, num_heads, self.hh_size + tomerge_size + 1),
+    #     #                            device=new_score.device, dtype=new_score.dtype)
+    #     #     new_kv_score.scatter_add_(dim=2, index=(pos_lut + 1).long(),
+    #     #                               src=new_score[:, :, :-self.recent_size])
+    #
+    #     return recent_kv_score, new_kv_score
+
+
+    def _kv_level_merge(self, tomerge_size, kv, prefilling, recent_kv_score, new_kv_score):
+        _, bsz, num_heads, kv_len, head_dim = kv.shape
+
+        idx_tomerge = torch.topk(-new_kv_score, k=tomerge_size, dim=-1)[1].sort(dim=-1)[0].long()
+        all_idx = torch.arange(0, kv_len).view(1, 1, -1).expand(bsz, num_heads, -1).to(kv.device)
+        mask_tomerge = torch.zeros_like(new_kv_score, dtype=torch.bool, device=kv.device)
+        mask_tomerge.scatter_(dim=2, index=idx_tomerge, src=torch.ones_like(idx_tomerge, dtype=torch.bool, device=kv.device))
+        idx_heavy = all_idx[~mask_tomerge].view(bsz, num_heads, -1)
+
+        kv_tomerge = torch.gather(input=kv, dim=3, index=idx_tomerge.unsqueeze(0).unsqueeze(-1).expand(2, -1, -1, -1, head_dim))
+        kv_heavy = torch.gather(input=kv, dim=3, index=idx_heavy.unsqueeze(0).unsqueeze(-1).expand(2, -1, -1, -1, head_dim))
+        scores = torch.stack((
+            self.seq_score[:, :, :-self.recent_size],
+            self.past_recent_score[:, :, :-self.recent_size],
+            self.cur_recent_score[:, :, :-self.recent_size],
+            new_kv_score
+        ), dim=0)
+        scores_tomerge = torch.gather(input=scores, dim=3, index=idx_tomerge.unsqueeze(0).expand(4, -1, -1, -1))
+        scores_heavy = torch.gather(input=scores, dim=3, index=idx_heavy.unsqueeze(0).expand(4, -1, -1, -1))
+        recent_kv_score_tomerge = scores_tomerge[-1, ...].view(bsz, num_heads, -1, 1).unsqueeze(0)
+        recent_kv_score_heavy = scores_heavy[-1, ...].view(bsz, num_heads, -1)
+        # scores_tomerge = scores_tomerge[:-1, ...]
+        # scores_heavy = scores_heavy[:-1, ...]
+
+
+        # scores = torch.stack((
+        #     self.seq_score[:, :, :-self.recent_size],
+        #     self.past_recent_score[:, :, :-self.recent_size],
+        #     self.cur_recent_score[:, :, :-self.recent_size]
+        # ), dim=0)
+        #
+        # mask_tomerge = torch.zeros_like(kv[0, ..., 0], dtype=torch.bool, device=kv.device)
+        # mask_tomerge.scatter_(dim=2, index=idx_tomerge, src=torch.ones_like(idx_tomerge, dtype=torch.bool, device=kv.device))
+        # mask_tomerge = mask_tomerge.unsqueeze(-1).expand(-1, -1, -1, head_dim)
+        #
+        # kv_tomerge = kv[mask_tomerge.unsqueeze(0).expand(2, -1, -1, -1, -1)].view(2, bsz, num_heads, -1, head_dim)
+        # recent_kv_score_tomerge = recent_kv_score[mask_tomerge[..., 0]].view(bsz, num_heads, -1, 1).unsqueeze(0)
+        # scores_tomerge = scores[mask_tomerge[..., 0].unsqueeze(0).expand(3, -1, -1, -1)].view(3, bsz, num_heads, -1)
+        #
+        # kv_heavy = kv[~mask_tomerge.unsqueeze(0).expand(2, -1, -1, -1, -1)].view(2, bsz, num_heads, -1, head_dim)
+        # recent_kv_score_heavy = recent_kv_score[~mask_tomerge[..., 0]].view(bsz, num_heads, -1)
+        # scores_heavy = scores[~mask_tomerge[..., 0].unsqueeze(0).expand(3, -1, -1, -1)].view(3, bsz, num_heads, -1)
+
+
+        # no protect
+        def sim_idx_merged():
+            # kv_sim = kv_tomerge @ kv_heavy.transpose(3,4)
+            # keys_similarity = kv_sim[0, ...]
+            # values_similarity = kv_sim[1, ...] # 这里v_sim又问题
+
+            # keys_similarity = kv_tomerge[0, ...] @ kv_heavy[0, ...].transpose(2, 3)
+            keys_similarity = ((kv_tomerge[0, ...] / torch.norm(kv_tomerge[0, ...], dim=-1, keepdim=True)) @
+                                 (kv_heavy[0, ...] / torch.norm(kv_heavy[0, ...], dim=-1, keepdim=True)).transpose(2, 3))
+            values_similarity = ((kv_tomerge[1, ...] / torch.norm(kv_tomerge[1, ...], dim=-1, keepdim=True)) @
+                                 (kv_heavy[1, ...] / torch.norm(kv_heavy[1, ...], dim=-1, keepdim=True)).transpose(2, 3))
+            keys_similarity[..., 0] = 0
+            values_similarity[..., 0] = 0
+
+            # # protect = False if self.protect_size == 0 or self.protect_size == self.recent_size else True
+            # if self.protect_size != 0 and self.protect_size != self.recent_size:
+            #     if self.protect_size==100:
+            #         protect_mask = recent_kv_score_heavy > torch.mean(recent_kv_score_heavy, dim=-1, keepdim=True)
+            #         keys_similarity[protect_mask.unsqueeze(2)] = 0
+            #     else:
+            #         idx_protect = torch.topk(recent_kv_score_heavy, k=self.protect_size+1, dim=-1)[1].sort(dim=-1)[0].long()
+            #         keys_similarity.scatter_(dim=-1, index=idx_protect.unsqueeze(2).expand(-1,-1,keys_similarity.shape[2],-1),
+            #                                  src=torch.zeros_like(idx_protect.unsqueeze(2).expand(-1,-1,keys_similarity.shape[2],-1), dtype=keys_similarity.dtype))
+
+            max_key_sim, idx_merged = torch.max(keys_similarity * values_similarity, dim=-1)
+            if self.sim_thrd != 0:
+                sim_mask = max_key_sim > self.sim_thrd  # [bsz, heads, tomerge_size]
+                idx_merged[~sim_mask] = 0
+            return idx_merged # no # n
+
+        idx_merged = sim_idx_merged().long()
+        idx_merged_exp = idx_merged.unsqueeze(0).unsqueeze(-1).expand(2, -1, -1, -1, head_dim)
+
+        # merge kv
+        kv_merged = torch.gather(kv_heavy, 3, idx_merged_exp)
+        recent_kv_score_merged = torch.gather(recent_kv_score_heavy, 2, idx_merged).unsqueeze(-1).unsqueeze(0)
+        # scores_merged = torch.gather(scores_heavy, 3, idx_merged.unsqueeze(-1).expand(3, -1, -1, -1))
+
+        if tomerge_size == 1:
+            kv_heavy.scatter_(dim=3, index=idx_merged_exp,
+                              src=((recent_kv_score_merged * kv_merged + recent_kv_score_tomerge * kv_tomerge)
+                                   / (recent_kv_score_merged + recent_kv_score_tomerge)))
+        else:
+            mask = (torch.arange(0, self.hh_size).view(1, 1, -1, 1).expand(bsz, num_heads, -1, -1).to(kv.device)
+                    == idx_merged.unsqueeze(2)).to(dtype=kv.dtype).unsqueeze(-1)
+            recent_kv_all_heavy = torch.sum(mask * recent_kv_score_tomerge[0, ...].unsqueeze(2), dim=3)
+            recent_kv_all = torch.gather(recent_kv_all_heavy[..., 0], dim=2, index=idx_merged).unsqueeze(-1).unsqueeze(0)
+
+            kv_heavy.scatter_(dim=3, index=idx_merged_exp,
+                              src=((recent_kv_score_merged * kv_merged) / (recent_kv_score_merged + recent_kv_all)))
+            kv_heavy.scatter_add_(dim=3, index=idx_merged_exp,
+                                  src=((recent_kv_score_tomerge * kv_tomerge) / (recent_kv_score_merged + recent_kv_all)))
+
+        # scores_heavy.scatter_add_(dim=3, index=idx_merged.unsqueeze(0).expand(3, -1, -1, -1),
+        #                           src=scores_tomerge)
+        # self.seq_score = torch.cat((scores_heavy[0, ...], self.seq_score[:, :, -self.recent_size:]), dim=2)
+        # self.past_recent_score = torch.cat((scores_heavy[1, ...], self.past_recent_score[:, :, -self.recent_size:]), dim=2)
+        # self.cur_recent_score = torch.cat((scores_heavy[2, ...], self.cur_recent_score[:, :, -self.recent_size:]), dim=2)
+
+        return kv_heavy
+
+    def __call__(self, past_key_values, attn_score_cache):
+
+        if past_key_values is None:
+            return None
+
+        if not self.prefilling:
+            return past_key_values
+
+        self._update_seq_score(attn_score_cache)
+
+        prefilling = self.prefilling
+        self.prefilling = False
+
+        bsz, num_heads, input_kv_len, head_dim = past_key_values[0].shape
+        tomerge_size = input_kv_len - self.cache_size # 4096 - 256
+        self.expand_size = min(self.seq_score.shape[2], self.max_seq_len) - self.cache_size
+        if tomerge_size <= 0 or (self.expand_size <= 0 and self.max_seq_len != self.cache_size):  # 如果还在kv_cache范围内，直接跳过
+            return past_key_values
+
+        keys = past_key_values[0][:, :, :-self.recent_size, :]
+        values = past_key_values[1][:, :, :-self.recent_size, :]
+        key_recent = past_key_values[0][:, :, -self.recent_size:, :]
+        value_recent = past_key_values[1][:, :, -self.recent_size:, :]
+
+        kv = torch.stack((keys, values), dim=0)
+
+        new_score = self._cal_new_score()
+
+        if prefilling:
+            kv, new_score = self._kv_level_prune(kv, new_score)
+            tomerge_size = self.expand_size
+
+        recent_kv_score = self.past_recent_score[:, :, :-self.recent_size]
+        new_kv_score = new_score[:, :, :-self.recent_size]
+        if self.recent_acc_num != 0:
+            recent_kv_score /= (self.recent_win + self.recent_acc_num)
+
+        kv = self._kv_level_merge(tomerge_size, kv, prefilling, recent_kv_score, new_kv_score)
+
+        keys = torch.cat((kv[0, ...], key_recent), dim=-2)
+        values = torch.cat((kv[1, ...], value_recent), dim=-2)
+
+        return (keys, values)
+
+    def _clean_scores(self):
+        self.seq_score = None
+        self.past_recent_score = None
+        self.cur_recent_score = None
+        self.recent_acc_num = None
+
+        self.prefilling = True
+
+
+class MyAlgLlamaAttention_streaming(nn.Module):  # 这里是一个layer
+    """Multi-headed attention from 'Attention Is All You Need' paper"""
+
+    def __init__(self, config: LlamaConfig):
+        super().__init__()
+        self.config = config
+        self.hidden_size = config.hidden_size
+        self.num_heads = config.num_attention_heads
+        self.head_dim = self.hidden_size // self.num_heads
+        self.num_key_value_heads = config.num_key_value_heads
+        self.num_key_value_groups = self.num_heads // self.num_key_value_heads
+        self.max_position_embeddings = config.max_position_embeddings
+        if config.rope_theta == None:
+            config.rope_theta = 10000.0
+        self.rope_theta = config.rope_theta
+
+        if (self.head_dim * self.num_heads) != self.hidden_size:
+            raise ValueError(
+                f"hidden_size must be divisible by num_heads (got `hidden_size`: {self.hidden_size}"
+                f" and `num_heads`: {self.num_heads})."
+            )
+        self.q_proj = nn.Linear(self.hidden_size, self.num_heads * self.head_dim, bias=False)
+        self.k_proj = nn.Linear(self.hidden_size, self.num_key_value_heads * self.head_dim, bias=False)
+        self.v_proj = nn.Linear(self.hidden_size, self.num_key_value_heads * self.head_dim, bias=False)
+        self.o_proj = nn.Linear(self.num_heads * self.head_dim, self.hidden_size, bias=False)
+        self._init_rope()
+        self.decoded_num = 0
+        self.redo_pe = config.redo_pe
+        self.sim_thrd = config.sim_thrd
+        if hasattr(config, 'protect_size'):
+            self.protect_size = config.protect_size
+        else:
+            self.protect_size = 0
+        if hasattr(config, 'recent_win'):
+            self.recent_win = config.recent_win
+        else:
+            self.recent_win = 0
+
+        self.hh_size = int(config.hh_size)
+        self.recent_size = int(config.recent_size)
+        self.cache_size = self.hh_size + self.recent_size
+        self.max_seq_len = int(config.max_seq_len)
+        self.protect_size = int(self.protect_size)
+        # self.pos_lut = None
+        # self.key_norm = None
+
+        self.kv_cache = MergeKVCache_LayerWise(
+            hh_size=self.hh_size,
+            recent_size=self.recent_size,
+            max_seq_len=self.max_seq_len,
+            sim_thrd=config.sim_thrd,
+            protect_size=self.protect_size,
+            recent_win=self.recent_win,
+            k_seq_dim=2,
+            v_seq_dim=2,
+        )
+
+    def _init_rope(self):
+        if self.config.rope_scaling is None:
+            self.rotary_emb = LlamaRotaryEmbedding(
+                self.head_dim,
+                max_position_embeddings=self.max_position_embeddings,
+                base=self.rope_theta,
+            )
+        else:
+            scaling_type = self.config.rope_scaling["type"]
+            scaling_factor = self.config.rope_scaling["factor"]
+            if scaling_type == "linear":
+                self.rotary_emb = LlamaLinearScalingRotaryEmbedding(
+                    self.head_dim,
+                    max_position_embeddings=self.max_position_embeddings,
+                    scaling_factor=scaling_factor,
+                    base=self.rope_theta,
+                )
+            elif scaling_type == "dynamic":
+                self.rotary_emb = LlamaDynamicNTKScalingRotaryEmbedding(
+                    self.head_dim,
+                    max_position_embeddings=self.max_position_embeddings,
+                    scaling_factor=scaling_factor,
+                    base=self.rope_theta,
+                )
+            else:
+                raise ValueError(f"Unknown RoPE scaling type {scaling_type}")
+
+    def _shape(self, tensor: torch.Tensor, seq_len: int, bsz: int):
+        return tensor.view(bsz, seq_len, self.num_heads, self.head_dim).transpose(1, 2).contiguous()
+
+    def _clean_cache(self):
+        self.kv_cache._clean_scores()
+        self.decoded_num = 0
+        # self.pos_lut = None
+        # self.key_norm = None
+
+    def forward(
+            self,
+            hidden_states: torch.Tensor,
+            attention_mask: Optional[torch.Tensor] = None,
+            position_ids: Optional[torch.LongTensor] = None,
+            past_key_value: Optional[Tuple[torch.Tensor]] = None,
+            output_attentions: bool = False,
+            use_cache: bool = False,
+    ) -> Tuple[torch.Tensor, Optional[torch.Tensor], Optional[Tuple[torch.Tensor]]]:
+
+        # start_event_total = torch.cuda.Event(enable_timing=True)
+        # end_event_total = torch.cuda.Event(enable_timing=True)
+        #
+        # start_event_expand = torch.cuda.Event(enable_timing=True)
+        # end_event_expand = torch.cuda.Event(enable_timing=True)
+        #
+        # start_event_compress = torch.cuda.Event(enable_timing=True)
+        # end_event_compress = torch.cuda.Event(enable_timing=True)
+        #
+        # # 记录总时间开始 +++++++++++++++++++++++++++++++++++++++++++
+        # torch.cuda.synchronize()
+        # start_event_total.record()
+
+        bsz, q_len, _ = hidden_states.size()
+
+        query_states = self.q_proj(hidden_states)
+        key_states = self.k_proj(hidden_states)
+        value_states = self.v_proj(hidden_states)
+
+        query_states = query_states.view(bsz, q_len, self.num_heads, self.head_dim).transpose(1, 2)
+        key_states = key_states.view(bsz, q_len, self.num_key_value_heads, self.head_dim).transpose(1, 2)
+        value_states = value_states.view(bsz, q_len, self.num_key_value_heads, self.head_dim).transpose(1, 2)
+
+        # remake causal mask, 不管是否redo_pe, 都要展开
+        past_key_values_length = past_key_value[0].shape[-2] if past_key_value is not None else 0
+        # if past_key_values_length >= self.cache_size and self.pos_lut is not None:
+        #     past_key_values_length = self.pos_lut.shape[-1] + self.recent_size
+
+        attention_mask = _make_causal_mask(
+            bsz=bsz,
+            tgt_len=q_len,
+            past_key_values_length=past_key_values_length,
+            dtype=query_states.dtype,
+            device=query_states.device,
+        )  # (tgt_len, tgt_len + past_key_values_length)
+
+        seq_len = key_states.shape[-2]
+        kv_seq_len = key_states.shape[-2]
+        if past_key_value is not None:
+            seq_len = seq_len + self.decoded_num
+            kv_seq_len += past_key_values_length # 展开后的长度
+        self.decoded_num = self.decoded_num + key_states.shape[-2]
+
+        # query (& key) PE
+        if self.redo_pe:
+            cos, sin = self.rotary_emb(value_states, seq_len=kv_seq_len)
+            query_position_ids = torch.arange(kv_seq_len - q_len, kv_seq_len, device=position_ids.device).unsqueeze(0)
+            query_states = apply_rotary_pos_emb_single(query_states, cos, sin, query_position_ids)
+        else:
+            if not position_ids.nelement() > 1:
+                position_ids[0][0] = seq_len - 1
+            cos, sin = self.rotary_emb(value_states, seq_len=seq_len)
+            query_states, key_states = apply_rotary_pos_emb(query_states, key_states, cos, sin, position_ids)
+
+        # # 第一个代码片段, expand ------------------------------------------
+        # torch.cuda.synchronize()
+        # start_event_expand.record()
+
+        # update key_states, value_states, past_key_value
+        # if self.redo_pe:
+        if past_key_value is not None:
+            key_states = torch.cat((past_key_value[0], key_states), dim=2)
+            value_states = torch.cat((past_key_value[1], value_states), dim=2)
+            past_key_value = (key_states, value_states) if use_cache else None
+
+            # # reuse k, v, self_attention
+            # # KV按照self.pos_lut展开
+            # if past_key_value[0].shape[-2] >= self.cache_size and self.pos_lut is not None:
+            #     # 用于past_key_values
+            #     key_states_ = torch.cat((past_key_value[0], key_states), dim=2)
+            #     value_states_ = torch.cat((past_key_value[1], value_states), dim=2)
+            #
+            #     # add zero class
+            #     self.pos_lut = self.pos_lut + 1
+            #
+            #     stacked_kv_former = torch.zeros((2, bsz, self.num_heads, 1 + past_key_value[0].shape[-2] - self.recent_size, self.head_dim),
+            #                                     dtype=key_states.dtype, device=key_states.device)
+            #     stacked_kv_former[0, :, :, 1:, ...] = past_key_value[0][:, :, :-self.recent_size, :]
+            #     stacked_kv_former[1, :, :, 1:, ...] = past_key_value[1][:, :, :-self.recent_size, :]
+            #     gathered_kv = torch.gather(stacked_kv_former, 3,
+            #                     self.pos_lut.unsqueeze(0).unsqueeze(-1).expand(2, -1, -1, -1, self.head_dim).long())
+            #     # gathered_kv[0, ...].mul_(self.key_norm)
+            #     key_states = torch.cat((
+            #         gathered_kv[0, ...],
+            #         past_key_value[0][:, :, -self.recent_size:, :],
+            #         key_states), dim=2)
+            #     value_states = torch.cat((
+            #         gathered_kv[1, ...],
+            #         past_key_value[1][:, :, -self.recent_size:, :],
+            #         value_states), dim=2)
+            #
+            #     # remove zero class
+            #     self.pos_lut = self.pos_lut - 1
+            #
+            #     past_key_value = (key_states_, value_states_) if use_cache else None
+            # else:
+            #     key_states = torch.cat((past_key_value[0], key_states), dim=2)
+            #     value_states = torch.cat((past_key_value[1], value_states), dim=2)
+            #     past_key_value = (key_states, value_states) if use_cache else None
+        else:
+            past_key_value = (key_states, value_states) if use_cache else None
+
+        # # 第一个代码片段, expand ------------------------------------------
+        # torch.cuda.synchronize()
+        # end_event_expand.record()
+
+        if self.redo_pe:
+            key_position_ids = torch.arange(kv_seq_len, device=position_ids.device).unsqueeze(0)  # 编码位置为0到kv_seq_len-1
+            key_states = apply_rotary_pos_emb_single(key_states, cos, sin, key_position_ids)
+
+        # repeat k/v heads if n_kv_heads < n_heads
+        key_states = repeat_kv(key_states, self.num_key_value_groups)
+        value_states = repeat_kv(value_states, self.num_key_value_groups)
+
+        attn_weights = torch.matmul(query_states, key_states.transpose(2, 3)) / math.sqrt(
+            self.head_dim
+        )
+
+        mask = ((value_states[..., 0:1] == 0) & (value_states[..., 1:2] == 0)).transpose(2, 3)
+        # mask = mask * torch.full_like(attn_weights, torch.finfo(attn_weights.dtype).min)
+        # attn_weights = attn_weights + mask
+        attn_weights += torch.where(mask, torch.finfo(attn_weights.dtype).min, 0)
+
+        if attn_weights.size() != (bsz, self.num_heads, q_len, kv_seq_len):
+            raise ValueError(
+                f"Attention weights should be of size {(bsz, self.num_heads, q_len, kv_seq_len)}, but is"
+                f" {attn_weights.size()}"
+            )
+
+        if attention_mask is not None:
+            if attention_mask.size() != (bsz, 1, q_len, kv_seq_len):
+                raise ValueError(
+                    f"Attention mask should be of size {(bsz, 1, q_len, kv_seq_len)}, but is {attention_mask.size()}"
+                )
+            attn_weights = attn_weights + attention_mask
+
+        # upcast attention to fp32
+        attn_weights = nn.functional.softmax(attn_weights, dim=-1, dtype=torch.float32).to(
+            query_states.dtype
+        )
+
+        # # 第二个代码片段, compress ======================================================
+        # torch.cuda.synchronize()
+        # start_event_compress.record()
+
+        past_key_value = (
+            self.kv_cache(past_key_value, attn_weights.detach().clone()[:, 0::self.num_key_value_groups, :, :]))
+
+        # # 第二个代码片段, compress ======================================================
+        # torch.cuda.synchronize()
+        # end_event_compress.record()
+
+        attn_output = torch.matmul(attn_weights, value_states)
+
+        if attn_output.size() != (bsz, self.num_heads, q_len, self.head_dim):
+            raise ValueError(
+                f"`attn_output` should be of size {(bsz, self.num_heads, q_len, self.head_dim)}, but is"
+                f" {attn_output.size()}"
+            )
+
+        attn_output = attn_output.transpose(1, 2).contiguous()
+        attn_output = attn_output.reshape(bsz, q_len, self.hidden_size)
+        attn_output = self.o_proj(attn_output)
+
+        # # 记录总时间结束 +++++++++++++++++++++++++++++++++++++++++++
+        # torch.cuda.synchronize()
+        # end_event_total.record()
+        #
+        # # 等待事件完成并计算时间
+        # torch.cuda.synchronize()
+        #
+        # # time_expand = start_event_expand.elapsed_time(end_event_expand)
+        # # time_compress = start_event_compress.elapsed_time(end_event_compress)
+        # time_total = start_event_total.elapsed_time(end_event_total)
+        #
+        # print("============================")
+        # # print(f"expand time: {time_expand} ms")
+        # # print(f"compress time: {time_compress} ms")
+        # print(f"total time: {time_total} ms")
+
+        return attn_output, attn_weights, past_key_value
+
+
+# # idx = 31
+#
+# def convert_kvcache_llama_MyAlg(model, config, assign_idx=None):
+#     global idx
+#     for name, module in reversed(model._modules.items()):
+#
+#         if len(list(module.children())) > 0:
+#             model._modules[name] = convert_kvcache_llama_MyAlg(module, config, assign_idx)
+#
+#         if isinstance(module, LlamaAttention):
+#             # model._modules[name] = LlamaAttention_heavy_hitter(config)
+#             config1 = copy.deepcopy(config)
+#             # if assign_idx != None and idx != assign_idx: # 只有指定层设置有cache budget，按照H2O进行压缩
+#             if assign_idx != None and idx == assign_idx:  # 只有指定层设置没有cache budget，不按照H2O进行压缩
+#                 # config1.sink_size = 0 # sink_size 不做处理
+#                 config1.recent_size = 10000
+#                 config1.hh_size = 10000
+#             model._modules[name] = MyAlgLlamaAttention_streaming(config1)
+#             # print(
+#             #     f'idx: {idx}, hh_size: {config1.hh_size}, recent_size: {config1.recent_size}, assign_idx: {assign_idx}')
+#             # idx = idx - 1
+#
+#     return model
+
+def convert_kvcache_llama_MyAlg(model, config):
+    for name, module in reversed(model._modules.items()):
+
+        if len(list(module.children())) > 0:
+            model._modules[name] = convert_kvcache_llama_MyAlg(module, config)
+
+        if isinstance(module, LlamaAttention):
+            model._modules[name] = MyAlgLlamaAttention_streaming(config)
+
+    return model

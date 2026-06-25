@@ -1,0 +1,141 @@
+
+pred 1 - 1
+eval 1 - 1
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-28 22:41:58]
+{'multifieldqa_en': 18.65, 'triviaqa': 61.82}
+pred 1 - 2
+eval 1 - 2
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-28 23:12:35]
+{'multifieldqa_en': 17.89, 'triviaqa': 59.75}
+pred 1 - 3
+eval 1 - 3
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-28 23:44:09]
+{'multifieldqa_en': 18.82, 'triviaqa': 62.19}
+pred 1 - 4
+eval 1 - 4
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 00:15:36]
+{'multifieldqa_en': 18.93, 'triviaqa': 61.99}
+pred 1 - 5
+eval 1 - 5
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 00:47:48]
+{'multifieldqa_en': 18.71, 'triviaqa': 62.32}
+pred 2 - 1
+eval 2 - 1
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 01:20:40]
+{'multifieldqa_en': 17.77, 'triviaqa': 59.63}
+pred 2 - 2
+eval 2 - 2
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 01:52:57]
+{'multifieldqa_en': 19.15, 'triviaqa': 57.48}
+pred 2 - 3
+eval 2 - 3
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 02:25:15]
+{'multifieldqa_en': 17.79, 'triviaqa': 59.41}
+pred 2 - 4
+eval 2 - 4
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 02:57:50]
+{'multifieldqa_en': 17.94, 'triviaqa': 59.58}
+pred 2 - 5
+eval 2 - 5
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 03:30:49]
+{'multifieldqa_en': 17.69, 'triviaqa': 59.61}
+pred 3 - 1
+eval 3 - 1
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 04:03:44]
+{'multifieldqa_en': 19.26, 'triviaqa': 61.26}
+pred 3 - 2
+eval 3 - 2
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 04:35:18]
+{'multifieldqa_en': 18.47, 'triviaqa': 60.28}
+pred 3 - 3
+eval 3 - 3
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 05:07:17]
+{'multifieldqa_en': 19.27, 'triviaqa': 61.11}
+pred 3 - 4
+eval 3 - 4
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 05:39:50]
+{'multifieldqa_en': 18.47, 'triviaqa': 61.36}
+pred 3 - 5
+eval 3 - 5
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 06:12:30]
+{'multifieldqa_en': 19.27, 'triviaqa': 61.26}
+pred 4 - 1
+eval 4 - 1
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 06:44:54]
+{'multifieldqa_en': 19.15, 'triviaqa': 60.93}
+pred 4 - 2
+eval 4 - 2
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 07:16:34]
+{'multifieldqa_en': 18.25, 'triviaqa': 60.87}
+pred 4 - 3
+eval 4 - 3
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 07:49:05]
+{'multifieldqa_en': 19.39, 'triviaqa': 60.78}
+pred 4 - 4
+eval 4 - 4
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 08:21:30]
+{'multifieldqa_en': 19.0, 'triviaqa': 61.63}
+pred 4 - 5
+eval 4 - 5
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 08:53:44]
+{'multifieldqa_en': 18.89, 'triviaqa': 61.43}
+pred 5 - 1
+eval 5 - 1
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 09:27:33]
+{'multifieldqa_en': 18.84, 'triviaqa': 61.82}
+pred 5 - 2
+eval 5 - 2
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 09:59:49]
+{'multifieldqa_en': 17.76, 'triviaqa': 59.72}
+pred 5 - 3
+eval 5 - 3
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 10:38:18]
+{'multifieldqa_en': 18.86, 'triviaqa': 62.54}
+pred 5 - 4
+eval 5 - 4
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 11:09:42]
+{'multifieldqa_en': 18.86, 'triviaqa': 62.15}
+pred 5 - 5
+eval 5 - 5
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 11:43:25]
+{'multifieldqa_en': 18.77, 'triviaqa': 61.82}
+
+5 - 3 ratio 1
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_384_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_384_0.9.jsonl']
+[2024-07-29 12:07:15]
+{'multifieldqa_en': 18.56, 'triviaqa': 64.62}
+
+5 - 5 ratio 3, class_sel 3
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_128_128_640_0.9.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_128_128_640_0.9.jsonl']
+[2024-07-29 13:36:25]
+{'multifieldqa_en': 19.43, 'triviaqa': 77.52}
+
+512, 128, thrd 1, max_seq_len 640
+Evaluating on: ['outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/multifieldqa_en_0_512_128_640_1.0.jsonl', 'outputs/eval_longbench/pred/Llama-2-7b-chat-hf_MyAlg/triviaqa_0_512_128_640_1.0.jsonl']
+[2024-07-29 13:50:13]
+{'multifieldqa_en': 23.07, 'triviaqa': 64.46}
